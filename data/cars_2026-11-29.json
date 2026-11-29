@@ -1,0 +1,71 @@
+[
+  {
+    "id": "211537266",
+    "title": "Mini Cooper JCW,170kW, carbon,kůže,TOPSTAV",
+    "price": "535 000 Kč",
+    "details": "2019  ·  73 000 km  ·  Benzín  ·  Automatická  ·  Mladá Boleslav  ·  Soukromý",
+    "link": "https://www.sauto.cz/osobni/detail/mini/cooper/211537266",
+    "image": "https://d19-a.sdn.cz/d_19/c_img_qH_C/kPXU1fy4LrDgKF21ocIfuV6R/3728.jpeg?fl=exf|res,360,270,3|jpg,80,,1",
+    "found_at": "29.11.2026 16:29"
+  },
+  {
+    "id": "211398900",
+    "title": "Mercedes-Benz GLC",
+    "price": "732 806 Kč",
+    "details": "2020  ·  92 000 km  ·  Nafta  ·  4×4  ·  Automatická  ·  Brno-město  ·  Autorro.cz",
+    "link": "https://www.sauto.cz/osobni/detail/mercedes-benz/glc/211398900",
+    "image": "https://d19-a.sdn.cz/d_19/c_img_qH_A/nQO0xPd86TDhsIbJKJIIRm2Au/593f.jpeg?fl=exf|res,360,270,3|jpg,80,,1",
+    "eq": [
+      "ambient",
+      "heated"
+    ],
+    "found_at": "29.11.2026 16:29"
+  },
+  {
+    "id": "211062846",
+    "title": "Mini Countryman COOPER 1.5 SE ALL4-1.maj-ČR",
+    "price": "419 977 Kč",
+    "details": "2019  ·  100 000 km  ·  Hybridní  ·  4×4  ·  Automatická  ·  Jindřichův Hradec  ·  ROSOCAR",
+    "link": "https://www.sauto.cz/osobni/detail/mini/countryman/211062846",
+    "image": "https://d19-a.sdn.cz/d_19/c_img_qF_A/nOdL4BtPEyD4lWfqGHtXFX1/8a6c.jpeg?fl=exf|res,360,270,3|jpg,80,,1",
+    "eq": [
+      "carplay",
+      "ambient",
+      "heated"
+    ],
+    "old_price": "419 997 Kč",
+    "found_at": "29.11.2026 16:29",
+    "price_drop_at": "29.11.2026 16:29"
+  },
+  {
+    "id": "211456359",
+    "title": "Mini Cooper LED*Navi*Pano*H&K*Automat",
+    "price": "519 000 Kč",
+    "details": "2022  ·  44 000 km  ·  Benzín  ·  Automatická  ·  Pardubice  ·  Soukromý",
+    "link": "https://www.sauto.cz/osobni/detail/mini/cooper/211456359",
+    "image": "https://d19-a.sdn.cz/d_19/c_img_qH_B/nQO0xPd86TCEwoKFD1IXkBBN/5c1c.jpeg?fl=exf|res,360,270,3|jpg,80,,1",
+    "eq": [
+      "carplay",
+      "ambient",
+      "heated"
+    ],
+    "old_price": "529 000 Kč",
+    "found_at": "29.11.2026 16:29",
+    "price_drop_at": "29.11.2026 16:29"
+  },
+  {
+    "id": "211042620",
+    "title": "BMW Řada 2 záruka 30 000 km | servis BMW",
+    "price": "483 500 Kč",
+    "details": "2023  ·  75 000 km  ·  Nafta  ·  Automatická  ·  Kladno  ·  Lemon Car Showroom",
+    "link": "https://www.sauto.cz/osobni/detail/bmw/rada-2/211042620",
+    "image": "https://d19-a.sdn.cz/d_19/c_img_qH_A/kb4JgeTdk3RI9DsGsISYDC4/c1ed.jpeg?fl=exf|res,360,270,3|jpg,80,,1",
+    "eq": [
+      "carplay",
+      "ambient"
+    ],
+    "old_price": "484 000 Kč",
+    "found_at": "29.11.2026 16:29",
+    "price_drop_at": "29.11.2026 16:29"
+  }
+]

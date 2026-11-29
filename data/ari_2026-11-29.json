@@ -1,0 +1,78 @@
+[
+  {
+    "id": "211536402",
+    "title": "Seat Leon 1.5 TSi DSG-AUTOMAT STYLE",
+    "price": "369 900 Kč",
+    "details": "2021  ·  85 455 km  ·  Benzín  ·  Automatická  ·  Pardubice  ·  Trendcars",
+    "link": "https://www.sauto.cz/osobni/detail/seat/leon/211536402",
+    "image": "https://d19-a.sdn.cz/d_19/c_img_qH_C/nPx0D3Tir80eAkDatzIflQNh/8b29.jpeg?fl=exf|res,360,270,3|jpg,80,,1",
+    "eq": [
+      "carplay",
+      "heated"
+    ],
+    "found_at": "29.11.2026 16:29"
+  },
+  {
+    "id": "211536237",
+    "title": "Volkswagen Golf 1.6TDI DSG PO VELKEM SERVISU",
+    "price": "169 900 Kč",
+    "details": "2015  ·  209 000 km  ·  Nafta  ·  Automatická  ·  Hlavní město Praha  ·  Soukromý",
+    "link": "https://www.sauto.cz/osobni/detail/volkswagen/golf/211536237",
+    "image": "https://d19-a.sdn.cz/d_19/c_img_qH_C/nPx0D3Tir8BEqULBMujIfZaac/275a.jpeg?fl=exf|res,360,270,3|jpg,80,,1",
+    "found_at": "29.11.2026 16:29"
+  },
+  {
+    "id": "210953304",
+    "title": "Volkswagen Golf I na splátky, automatická přev",
+    "price": "215 000 Kč",
+    "details": "2019  ·  228 000 km  ·  Nafta  ·  Automatická  ·  Karviná  ·  Soukromý",
+    "link": "https://www.sauto.cz/osobni/detail/volkswagen/golf/210953304",
+    "image": "https://d19-a.sdn.cz/d_19/c_img_qE_B/kPVqmweP7JC1dLSHCWHheXoD/f3b5.jpeg?fl=exf|res,360,270,3|jpg,80,,1",
+    "eq": [
+      "heated"
+    ],
+    "old_price": "219 000 Kč",
+    "found_at": "29.11.2026 16:29",
+    "price_drop_at": "29.11.2026 16:29"
+  },
+  {
+    "id": "211484835",
+    "title": "Volkswagen Golf VII Alltrack 2.0 TDI 135 kW",
+    "price": "274 500 Kč",
+    "details": "2015  ·  192 800 km  ·  Nafta  ·  Automatická  ·  Kladno  ·  Lemon Car Showroom",
+    "link": "https://www.sauto.cz/osobni/detail/volkswagen/golf/211484835",
+    "image": "https://d19-a.sdn.cz/d_19/c_img_qH_C/nPx0D3Tir8CJY3HBAQgIel5oH/46d9.jpeg?fl=exf|res,360,270,3|jpg,80,,1",
+    "old_price": "275 000 Kč",
+    "found_at": "29.11.2026 16:29",
+    "price_drop_at": "29.11.2026 16:29"
+  },
+  {
+    "id": "211381755",
+    "title": "Mercedes-Benz Třídy A A 180 | 1.6 Benzín Servis ČR",
+    "price": "284 000 Kč",
+    "details": "2016  ·  162 000 km  ·  Benzín  ·  Automatická  ·  Kladno  ·  Lemon Car Showroom",
+    "link": "https://www.sauto.cz/osobni/detail/mercedes-benz/tridy-a/211381755",
+    "image": "https://d19-a.sdn.cz/d_19/c_img_qH_A/kb4JgeTdk3RI9Drx5ISWvNv/e6e6.jpeg?fl=exf|res,360,270,3|jpg,80,,1",
+    "eq": [
+      "heated"
+    ],
+    "old_price": "284 500 Kč",
+    "found_at": "29.11.2026 16:29",
+    "price_drop_at": "29.11.2026 16:29"
+  },
+  {
+    "id": "210919398",
+    "title": "Mercedes-Benz CLA 220 CDI AMG AUTOMAT",
+    "price": "329 999 Kč",
+    "details": "2016  ·  244 000 km  ·  Nafta  ·  4×4  ·  Automatická  ·  Rychnov nad Kněžnou  ·  Autobazar Čestice",
+    "link": "https://www.sauto.cz/osobni/detail/mercedes-benz/cla/210919398",
+    "image": "https://d19-a.sdn.cz/d_19/c_img_qE_A/kPVqmweP7JDPI8sWlHd2QyX/02d0.jpeg?fl=exf|res,360,270,3|jpg,80,,1",
+    "eq": [
+      "ambient",
+      "heated"
+    ],
+    "old_price": "349 999 Kč",
+    "found_at": "29.11.2026 16:29",
+    "price_drop_at": "29.11.2026 16:29"
+  }
+]
