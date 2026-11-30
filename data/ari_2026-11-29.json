@@ -38,13 +38,13 @@
   {
     "id": "211484835",
     "title": "Volkswagen Golf VII Alltrack 2.0 TDI 135 kW",
-    "price": "274 500 Kč",
+    "price": "270 000 Kč",
     "details": "2015  ·  192 800 km  ·  Nafta  ·  Automatická  ·  Kladno  ·  Lemon Car Showroom",
     "link": "https://www.sauto.cz/osobni/detail/volkswagen/golf/211484835",
     "image": "https://d19-a.sdn.cz/d_19/c_img_qH_C/nPx0D3Tir8CJY3HBAQgIel5oH/46d9.jpeg?fl=exf|res,360,270,3|jpg,80,,1",
     "old_price": "275 000 Kč",
     "found_at": "29.11.2026 16:29",
-    "price_drop_at": "29.11.2026 16:29"
+    "price_drop_at": "30.11.2026 02:18"
   },
   {
     "id": "211381755",
@@ -74,5 +74,29 @@
     "old_price": "349 999 Kč",
     "found_at": "29.11.2026 16:29",
     "price_drop_at": "29.11.2026 16:29"
+  },
+  {
+    "id": "211537500",
+    "title": "Volvo V40 D2 - opečováváno, dvě sady kol",
+    "price": "190 000 Kč",
+    "details": "2014  ·  180 600 km  ·  Nafta  ·  Automatická  ·  Hlavní město Praha  ·  Soukromý",
+    "link": "https://www.sauto.cz/osobni/detail/volvo/v40/211537500",
+    "image": "https://d19-a.sdn.cz/d_19/c_img_qH_C/nPx0D3Tir8CYNsrBXeRIfwBqO/d8b0.jpeg?fl=exf|res,360,270,3|jpg,80,,1",
+    "eq": [
+      "ambient",
+      "heated"
+    ],
+    "found_at": "30.11.2026 02:18"
+  },
+  {
+    "id": "211391136",
+    "title": "Volkswagen Golf 2.0 TDI 110 KW NOVÉ ROZVODY",
+    "price": "184 900 Kč",
+    "details": "2014  ·  236 349 km  ·  Nafta  ·  Automatická  ·  Plzeň-město  ·  Auto Jateční",
+    "link": "https://www.sauto.cz/osobni/detail/volkswagen/golf/211391136",
+    "image": "https://d19-a.sdn.cz/d_19/c_img_qH_A/kb4JgeTdkbxLFDeW5IRFOPC/7f07.jpeg?fl=exf|res,360,270,3|jpg,80,,1",
+    "old_price": "189 900 Kč",
+    "found_at": "30.11.2026 02:18",
+    "price_drop_at": "30.11.2026 02:18"
   }
 ]

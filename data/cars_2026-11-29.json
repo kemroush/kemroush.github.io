@@ -56,7 +56,7 @@
   {
     "id": "211042620",
     "title": "BMW Řada 2 záruka 30 000 km | servis BMW",
-    "price": "483 500 Kč",
+    "price": "479 000 Kč",
     "details": "2023  ·  75 000 km  ·  Nafta  ·  Automatická  ·  Kladno  ·  Lemon Car Showroom",
     "link": "https://www.sauto.cz/osobni/detail/bmw/rada-2/211042620",
     "image": "https://d19-a.sdn.cz/d_19/c_img_qH_A/kb4JgeTdk3RI9DsGsISYDC4/c1ed.jpeg?fl=exf|res,360,270,3|jpg,80,,1",
@@ -66,6 +66,43 @@
     ],
     "old_price": "484 000 Kč",
     "found_at": "29.11.2026 16:29",
-    "price_drop_at": "29.11.2026 16:29"
+    "price_drop_at": "30.11.2026 02:18"
+  },
+  {
+    "id": "211538409",
+    "title": "Mercedes-Benz CLA CLA 200 *4Matic *",
+    "price": "680 096 Kč",
+    "details": "2022  ·  60 024 km  ·  Nafta  ·  4×4  ·  Automatická  ·  Hlavní město Praha  ·  AutoExpo Praha, s.r.o.",
+    "link": "https://www.sauto.cz/osobni/detail/mercedes-benz/cla/211538409",
+    "image": "https://d19-a.sdn.cz/d_19/c_img_qH_C/nPx0D3Tir8CJY3HBeHvIf5KTN/221f.jpeg?fl=exf|res,360,270,3|jpg,80,,1",
+    "eq": [
+      "carplay"
+    ],
+    "found_at": "30.11.2026 02:18"
+  },
+  {
+    "id": "211538148",
+    "title": "Mercedes-Benz Třídy A A250e DCT AMG Line",
+    "price": "714 771 Kč",
+    "details": "2022  ·  79 978 km  ·  Hybridní  ·  Automatická  ·  Hlavní město Praha  ·  AutoExpo Praha, s.r.o.",
+    "link": "https://www.sauto.cz/osobni/detail/mercedes-benz/tridy-a/211538148",
+    "image": "https://d19-a.sdn.cz/d_19/c_img_qH_C/nPx0D3Tir8ClOypBbY7If1KqB/a702.jpeg?fl=exf|res,360,270,3|jpg,80,,1",
+    "eq": [
+      "carplay"
+    ],
+    "found_at": "30.11.2026 02:18"
+  },
+  {
+    "id": "211537638",
+    "title": "Mercedes-Benz Třídy A A200 Progressive Advance",
+    "price": "635 000 Kč",
+    "details": "2025  ·  32 000 km  ·  Benzín  ·  Automatická  ·  Hlavní město Praha  ·  Soukromý",
+    "link": "https://www.sauto.cz/osobni/detail/mercedes-benz/tridy-a/211537638",
+    "image": "https://d19-a.sdn.cz/d_19/c_img_qH_C/nPx0D3Tir8BjpueBnoSIfxOEY/651a.jpeg?fl=exf|res,360,270,3|jpg,80,,1",
+    "eq": [
+      "carplay",
+      "heated"
+    ],
+    "found_at": "30.11.2026 02:18"
   }
 ]
