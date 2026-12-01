@@ -1,0 +1,53 @@
+[
+  {
+    "id": "211545252",
+    "title": "Toyota Corolla Kůže, původ CZ, nehavarováno",
+    "price": "330 000 Kč",
+    "details": "2019  ·  216 000 km  ·  Hybridní  ·  Automatická  ·  Olomouc  ·  Soukromý",
+    "link": "https://www.sauto.cz/osobni/detail/toyota/corolla/211545252",
+    "image": "https://d19-a.sdn.cz/d_19/c_img_qI_A/oPX96rkix4BKSj7FTIgvv9K/3447.jpeg?fl=exf|res,360,270,3|jpg,80,,1",
+    "eq": [
+      "carplay",
+      "ambient",
+      "heated"
+    ],
+    "found_at": "01.12.2026 09:57"
+  },
+  {
+    "id": "211544253",
+    "title": "BMW Řada 1 F40,2020 103kw 1maj.ČR124000km",
+    "price": "359 000 Kč",
+    "details": "2020  ·  124 000 km  ·  Benzín  ·  Automatická  ·  Hlavní město Praha  ·  Soukromý",
+    "link": "https://www.sauto.cz/osobni/detail/bmw/rada-1/211544253",
+    "image": "https://d19-a.sdn.cz/d_19/c_img_qH_C/kO20jS1CRvwK7dD7cIgeVoa/8f82.jpeg?fl=exf|res,360,270,3|jpg,80,,1",
+    "eq": [
+      "carplay",
+      "ambient",
+      "heated"
+    ],
+    "found_at": "01.12.2026 09:57"
+  },
+  {
+    "id": "211544268",
+    "title": "Mercedes-Benz Třídy A 2.2 CDI A200 AMG,AT,bixen",
+    "price": "240 000 Kč",
+    "details": "2014  ·  171 759 km  ·  Nafta  ·  Automatická  ·  Hlavní město Praha  ·  Auto ESA",
+    "link": "https://www.sauto.cz/osobni/detail/mercedes-benz/tridy-a/211544268",
+    "image": "https://d19-a.sdn.cz/d_19/c_img_qH_C/oPX96rkix4NbOlYmIgeQmS/ba99.jpeg?fl=exf|res,360,270,3|jpg,80,,1",
+    "eq": [
+      "heated"
+    ],
+    "found_at": "01.12.2026 09:57"
+  },
+  {
+    "id": "211210866",
+    "title": "Mercedes-Benz CLA",
+    "price": "219 446 Kč",
+    "details": "2017  ·  196 671 km  ·  Benzín  ·  Automatická  ·  Brno-město  ·  Autorro.cz",
+    "link": "https://www.sauto.cz/osobni/detail/mercedes-benz/cla/211210866",
+    "image": "https://d19-a.sdn.cz/d_19/c_img_qG_A/kcKfrMAkFnIwlB1zH8TvuD/df9d.jpeg?fl=exf|res,360,270,3|jpg,80,,1",
+    "old_price": "219 671 Kč",
+    "found_at": "01.12.2026 09:57",
+    "price_drop_at": "01.12.2026 09:57"
+  }
+]

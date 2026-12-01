@@ -1,0 +1,44 @@
+[
+  {
+    "id": "211544073",
+    "title": "Mercedes-Benz Třídy A A220d 4Matic AMG Line",
+    "price": "677 749 Kč",
+    "details": "2022  ·  95 300 km  ·  Nafta  ·  4×4  ·  Automatická  ·  Hlavní město Praha  ·  AutoExpo Praha, s.r.o.",
+    "link": "https://www.sauto.cz/osobni/detail/mercedes-benz/tridy-a/211544073",
+    "image": "https://d19-a.sdn.cz/d_19/c_img_qH_C/nPx0D3Tir8CYNsrBgtBIgcRJ3/ce5e.jpeg?fl=exf|res,360,270,3|jpg,80,,1",
+    "eq": [
+      "carplay"
+    ],
+    "found_at": "01.12.2026 09:57"
+  },
+  {
+    "id": "211042620",
+    "title": "BMW Řada 2 záruka 30 000 km | servis BMW",
+    "price": "470 000 Kč",
+    "details": "2023  ·  75 000 km  ·  Nafta  ·  Automatická  ·  Kladno  ·  Lemon Car Showroom",
+    "link": "https://www.sauto.cz/osobni/detail/bmw/rada-2/211042620",
+    "image": "https://d19-a.sdn.cz/d_19/c_img_qH_A/kb4JgeTdk3RI9DsGsISYDC4/c1ed.jpeg?fl=exf|res,360,270,3|jpg,80,,1",
+    "eq": [
+      "carplay",
+      "ambient"
+    ],
+    "old_price": "477 000 Kč",
+    "found_at": "01.12.2026 09:57",
+    "price_drop_at": "01.12.2026 09:57"
+  },
+  {
+    "id": "211451034",
+    "title": "BMW Řada 3 320d xDrive WEBASTO TAŽNÉ",
+    "price": "688 000 Kč",
+    "details": "2024  ·  81 981 km  ·  Nafta  ·  4×4  ·  Automatická  ·  Znojmo  ·  Autocentrum Cars Trade M&M",
+    "link": "https://www.sauto.cz/osobni/detail/bmw/rada-3/211451034",
+    "image": "https://d19-a.sdn.cz/d_19/c_img_qH_B/nQO0xPd86TCEwoKCgEiIWcQR0/0eca.jpeg?fl=exf|res,360,270,3|jpg,80,,1",
+    "eq": [
+      "carplay",
+      "heated"
+    ],
+    "old_price": "698 000 Kč",
+    "found_at": "01.12.2026 09:57",
+    "price_drop_at": "01.12.2026 09:57"
+  }
+]
