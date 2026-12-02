@@ -1,0 +1,523 @@
+[
+  {
+    "id": "211554483",
+    "title": "Toyota Auris 1,6 BENZIN -AUTOMAT",
+    "price": "215 000 Kč",
+    "details": "2014  ·  111 000 km  ·  Benzín  ·  Automatická  ·  Ostrava-město  ·  Soukromý",
+    "link": "https://www.sauto.cz/osobni/detail/toyota/auris/211554483",
+    "image": "https://d19-a.sdn.cz/d_19/c_img_qI_A/kPXN5fHMVvBOf9OGLIhUSRC/d933.jpeg?fl=exf|res,360,270,3|jpg,80,,1",
+    "eq": [
+      "heated"
+    ],
+    "found_at": "02.12.2026 08:57"
+  },
+  {
+    "id": "211546131",
+    "title": "Seat Leon 2.0 TDI 110kW DSG / Tažné",
+    "price": "330 000 Kč",
+    "details": "2023  ·  186 398 km  ·  Nafta  ·  Automatická  ·  Hlavní město Praha  ·  Autodraft",
+    "link": "https://www.sauto.cz/osobni/detail/seat/leon/211546131",
+    "image": "https://d19-a.sdn.cz/d_19/c_img_qI_A/oPX96rkix4B7zq096IgzVSe/5347.jpeg?fl=exf|res,360,270,3|jpg,80,,1",
+    "eq": [
+      "heated"
+    ],
+    "found_at": "02.12.2026 08:57"
+  },
+  {
+    "id": "211551102",
+    "title": "Seat Leon FR DSG PANO KAMERA",
+    "price": "399 990 Kč",
+    "details": "2021  ·  161 000 km  ·  Nafta  ·  Automatická  ·  Praha-západ  ·  Soukromý",
+    "link": "https://www.sauto.cz/osobni/detail/seat/leon/211551102",
+    "image": "https://d19-a.sdn.cz/d_19/c_img_qI_A/oQOEYyzfcuC2by3BiQIhHiw8/ef7a.jpeg?fl=exf|res,360,270,3|jpg,80,,1",
+    "eq": [
+      "carplay",
+      "ambient",
+      "heated"
+    ],
+    "found_at": "02.12.2026 08:57"
+  },
+  {
+    "id": "211550631",
+    "title": "Volkswagen Golf IQ LIGHTS VIRTUAL STYLE DSG",
+    "price": "399 990 Kč",
+    "details": "2023  ·  107 000 km  ·  Nafta  ·  Automatická  ·  Praha-západ  ·  Soukromý",
+    "link": "https://www.sauto.cz/osobni/detail/volkswagen/golf/211550631",
+    "image": "https://d19-a.sdn.cz/d_19/c_img_qI_A/nPxyUobgwKCbyprBa7IhHHum/0742.jpeg?fl=exf|res,360,270,3|jpg,80,,1",
+    "eq": [
+      "carplay",
+      "ambient",
+      "heated"
+    ],
+    "found_at": "02.12.2026 08:57"
+  },
+  {
+    "id": "211550115",
+    "title": "Volkswagen Golf 2.0 TDI 110KW DSG STYLE KAMERA",
+    "price": "399 990 Kč",
+    "details": "2024  ·  123 000 km  ·  Nafta  ·  Automatická  ·  Praha-západ  ·  Soukromý",
+    "link": "https://www.sauto.cz/osobni/detail/volkswagen/golf/211550115",
+    "image": "https://d19-a.sdn.cz/d_19/c_img_qI_A/nPxyUobgwKCfU06GMIhDgAv/8c66.jpeg?fl=exf|res,360,270,3|jpg,80,,1",
+    "eq": [
+      "carplay",
+      "ambient"
+    ],
+    "found_at": "02.12.2026 08:57"
+  },
+  {
+    "id": "211549548",
+    "title": "Škoda Fabia 1.5 TSI 110kW Style Plus DSG",
+    "price": "389 900 Kč",
+    "details": "2023  ·  71 359 km  ·  Benzín  ·  Automatická  ·  Karviná  ·  AUTO TOMAN s.r.o. - Škoda Plus",
+    "link": "https://www.sauto.cz/osobni/detail/skoda/fabia/211549548",
+    "image": "https://d19-a.sdn.cz/d_19/c_img_qI_A/nPxyUobgwKD6GXbBTEIg9Idj/c12e.jpeg?fl=exf|res,360,270,3|jpg,80,,1",
+    "eq": [
+      "heated"
+    ],
+    "found_at": "02.12.2026 08:57"
+  },
+  {
+    "id": "211549275",
+    "title": "Škoda Scala 1.5 TSi 110kW Style",
+    "price": "387 900 Kč",
+    "details": "2023  ·  99 417 km  ·  Benzín  ·  Automatická  ·  Brno-město  ·  AUTONOVA BRNO s.r.o. - Škoda Plus",
+    "link": "https://www.sauto.cz/osobni/detail/skoda/scala/211549275",
+    "image": "https://d19-a.sdn.cz/d_19/c_img_qI_A/oQOEYyzfcuBIwFHGMIg8fYy/6d39.jpeg?fl=exf|res,360,270,3|jpg,80,,1",
+    "eq": [
+      "heated"
+    ],
+    "found_at": "02.12.2026 08:57"
+  },
+  {
+    "id": "211548465",
+    "title": "Seat Leon 2.0 TDI 110kW DSG FR",
+    "price": "298 000 Kč",
+    "details": "2021  ·  173 013 km  ·  Nafta  ·  Automatická  ·  Hlavní město Praha  ·  Autodraft",
+    "link": "https://www.sauto.cz/osobni/detail/seat/leon/211548465",
+    "image": "https://d19-a.sdn.cz/d_19/c_img_qI_A/nPxyUobgwKB3qltGOIg6MOz/a27c.jpeg?fl=exf|res,360,270,3|jpg,80,,1",
+    "eq": [
+      "heated"
+    ],
+    "found_at": "02.12.2026 08:57"
+  },
+  {
+    "id": "211547427",
+    "title": "Škoda Scala Škoda Scala 1.6 TDI 85 kW",
+    "price": "310 000 Kč",
+    "details": "2019  ·  86 837 km  ·  Nafta  ·  Automatická  ·  Břeclav  ·  Soukromý",
+    "link": "https://www.sauto.cz/osobni/detail/skoda/scala/211547427",
+    "image": "https://d19-a.sdn.cz/d_19/c_img_qI_A/kO20jS1CRvwK7dGOUIg3iGs/657e.jpeg?fl=exf|res,360,270,3|jpg,80,,1",
+    "eq": [
+      "carplay",
+      "ambient",
+      "heated"
+    ],
+    "found_at": "02.12.2026 08:57"
+  },
+  {
+    "id": "211547595",
+    "title": "Toyota Yaris 1.33 Dual VVT-i AT Bi-tone Sen",
+    "price": "269 900 Kč",
+    "details": "2016  ·  102 650 km  ·  Benzín  ·  Automatická  ·  Hlavní město Praha  ·  Louwman Praha",
+    "link": "https://www.sauto.cz/osobni/detail/toyota/yaris/211547595",
+    "image": "https://d19-a.sdn.cz/d_19/c_img_qI_A/oPX96rkix4TqWfCErIg3khT/6632.jpeg?fl=exf|res,360,270,3|jpg,80,,1",
+    "eq": [
+      "heated"
+    ],
+    "found_at": "02.12.2026 08:57"
+  },
+  {
+    "id": "211547589",
+    "title": "Kia Rio 1.0 I 73 KW AUTOMAT",
+    "price": "289 000 Kč",
+    "details": "2023  ·  35 000 km  ·  Benzín  ·  Automatická  ·  Ústí nad Orlicí  ·  Autocentrum Zámrsk",
+    "link": "https://www.sauto.cz/osobni/detail/kia/rio/211547589",
+    "image": "https://d19-a.sdn.cz/d_19/c_img_qI_A/nOcRhi5X5HCip5lqxIg3jnt/c8b2.jpeg?fl=exf|res,360,270,3|jpg,80,,1",
+    "found_at": "02.12.2026 08:57"
+  },
+  {
+    "id": "211547304",
+    "title": "Seat Leon FR 1.5 TSI 110 kW",
+    "price": "399 990 Kč",
+    "details": "2021  ·  178 353 km  ·  Benzín  ·  Automatická  ·  Nymburk  ·  Louda Auto+  ( 6 poboček v 6 krajích )",
+    "link": "https://www.sauto.cz/osobni/detail/seat/leon/211547304",
+    "image": "https://d19-a.sdn.cz/d_19/c_img_qI_A/nOcRhi5X5HBIXsKRyIg21Vb/d7f8.jpeg?fl=exf|res,360,270,3|jpg,80,,1",
+    "eq": [
+      "carplay",
+      "ambient"
+    ],
+    "found_at": "02.12.2026 08:57"
+  },
+  {
+    "id": "211546722",
+    "title": "Seat Leon FR 2.0TDi DSG LED Výbava Serv",
+    "price": "240 000 Kč",
+    "details": "2015  ·  164 076 km  ·  Nafta  ·  Automatická  ·  Hlavní město Praha  ·  DEAN AUTA",
+    "link": "https://www.sauto.cz/osobni/detail/seat/leon/211546722",
+    "image": "https://d19-a.sdn.cz/d_19/c_img_qI_A/nOcRhi5X5HBSBhjx8Ig1beg/39cc.jpeg?fl=exf|res,360,270,3|jpg,80,,1",
+    "eq": [
+      "carplay",
+      "heated"
+    ],
+    "found_at": "02.12.2026 08:57"
+  },
+  {
+    "id": "211545981",
+    "title": "Škoda Scala 1.5 TSI DSG Style",
+    "price": "379 000 Kč",
+    "details": "2023  ·  111 718 km  ·  Benzín  ·  Automatická  ·  Praha-západ  ·  Future Drivalia",
+    "link": "https://www.sauto.cz/osobni/detail/skoda/scala/211545981",
+    "image": "https://d19-a.sdn.cz/d_19/c_img_qI_A/kO20jS1CRvDpR0RFKXIgyxmy/459f.jpeg?fl=exf|res,360,270,3|jpg,80,,1",
+    "eq": [
+      "carplay",
+      "heated"
+    ],
+    "found_at": "02.12.2026 08:57"
+  },
+  {
+    "id": "211536987",
+    "title": "Volkswagen Golf VW Golf 7.5 R-Line 2.0 TDI 110",
+    "price": "390 000 Kč",
+    "details": "2017  ·  51 000 km  ·  Nafta  ·  Automatická  ·  Hlavní město Praha  ·  Soukromý",
+    "link": "https://www.sauto.cz/osobni/detail/volkswagen/golf/211536987",
+    "image": "https://d19-a.sdn.cz/d_19/c_img_qH_C/kPXU1fy4LrBSIouDG93Ifr1fx/7779.jpeg?fl=exf|res,360,270,3|jpg,80,,1",
+    "eq": [
+      "ambient",
+      "heated"
+    ],
+    "found_at": "02.12.2026 08:57"
+  },
+  {
+    "id": "210879677",
+    "title": "Mercedes-Benz CLA 200*CDI*4M*AMG packet_2019",
+    "price": "400 000 Kč",
+    "details": "2019  ·  125 000 km  ·  Nafta  ·  4×4  ·  Automatická  ·  Hlavní město Praha  ·  Soukromý",
+    "link": "https://www.sauto.cz/osobni/detail/mercedes-benz/cla/210879677",
+    "image": "https://d19-a.sdn.cz/d_19/c_img_qE_A/kO7lxrd9zlCpNXioGWHZZb36/b797.jpeg?fl=exf|res,360,270,3|jpg,80,,1",
+    "found_at": "02.12.2026 08:57"
+  },
+  {
+    "id": "211424586",
+    "title": "Toyota C-HR Hybrid Active 1.8 VVT-i 90 kW",
+    "price": "399 990 Kč",
+    "details": "2019  ·  70 911 km  ·  Hybridní  ·  Automatická  ·  Nymburk  ·  Louda Auto+  ( 6 poboček v 6 krajích )",
+    "link": "https://www.sauto.cz/osobni/detail/toyota/c-hr/211424586",
+    "image": "https://d19-a.sdn.cz/d_19/c_img_qH_B/nQO0xPd86TDrngKDXDpIX8PhQ/d690.jpeg?fl=exf|res,360,270,3|jpg,80,,1",
+    "eq": [
+      "heated"
+    ],
+    "found_at": "02.12.2026 08:57"
+  },
+  {
+    "id": "210551501",
+    "title": "Toyota Corolla 1.8HSD, ČR, ComTech, DPH",
+    "price": "369 900 Kč",
+    "details": "2021  ·  147 230 km  ·  Hybridní  ·  Automatická  ·  Příbram  ·  Toyota Dolák Příbram",
+    "link": "https://www.sauto.cz/osobni/detail/toyota/corolla/210551501",
+    "image": "https://d19-a.sdn.cz/d_19/c_img_qF_A/k0OqwCKRDbeZQKLwHvdryV/0d67.jpeg?fl=exf|res,360,270,3|jpg,80,,1",
+    "eq": [
+      "heated"
+    ],
+    "found_at": "02.12.2026 08:57"
+  },
+  {
+    "id": "210498647",
+    "title": "Volkswagen Golf R-LINE/DSG/PANO/ACC/MATRIX",
+    "price": "399 990 Kč",
+    "details": "2021  ·  162 931 km  ·  Nafta  ·  Automatická  ·  Plzeň-město  ·  AutoBezObalu - prověřené vozy",
+    "link": "https://www.sauto.cz/osobni/detail/volkswagen/golf/210498647",
+    "image": "https://d19-a.sdn.cz/d_19/c_img_qH_A/nQO0xPd86TDi9WND1KXIRkwt1/79eb.jpeg?fl=exf|res,360,270,3|jpg,80,,1",
+    "eq": [
+      "carplay",
+      "ambient",
+      "heated"
+    ],
+    "found_at": "02.12.2026 08:57"
+  },
+  {
+    "id": "211184109",
+    "title": "Seat Leon 2.0TDI 110kW DSG FR ST,1.Maj",
+    "price": "375 000 Kč",
+    "details": "2022  ·  117 044 km  ·  Nafta  ·  Automatická  ·  Olomouc  ·  ZdeKupAuto Olomouc",
+    "link": "https://www.sauto.cz/osobni/detail/seat/leon/211184109",
+    "image": "https://d19-a.sdn.cz/d_19/c_img_qF_C/nOdL4BtPEyBuWMSCREH5840i/c4b2.jpeg?fl=exf|res,360,270,3|jpg,80,,1",
+    "eq": [
+      "carplay",
+      "heated"
+    ],
+    "old_price": "378 000 Kč",
+    "found_at": "02.12.2026 08:57",
+    "price_drop_at": "02.12.2026 08:57"
+  },
+  {
+    "id": "210840788",
+    "title": "Seat Leon 2.0TDI 110kW DSG FR ST,1.Maj",
+    "price": "370 000 Kč",
+    "details": "2022  ·  121 127 km  ·  Nafta  ·  Automatická  ·  Olomouc  ·  ZdeKupAuto Olomouc",
+    "link": "https://www.sauto.cz/osobni/detail/seat/leon/210840788",
+    "image": "https://d19-a.sdn.cz/d_19/c_img_qD_C/nEwftpXyZJX4umEPHVIzaS/623d.jpeg?fl=exf|res,360,270,3|jpg,80,,1",
+    "eq": [
+      "carplay",
+      "ambient",
+      "heated"
+    ],
+    "old_price": "375 000 Kč",
+    "found_at": "02.12.2026 08:57",
+    "price_drop_at": "02.12.2026 08:57"
+  },
+  {
+    "id": "210460847",
+    "title": "Volkswagen Golf 1.5 TSi Comfortline DSG, ČR",
+    "price": "349 877 Kč",
+    "details": "2018  ·  62 700 km  ·  Benzín  ·  Automatická  ·  Ostrava-město  ·  AUTOHITY CZ s. r. o.",
+    "link": "https://www.sauto.cz/osobni/detail/volkswagen/golf/210460847",
+    "image": "https://d19-a.sdn.cz/d_19/c_img_qB_B/kcHp2YdDtCDcb5BGQGrUAIW/4709.jpeg?fl=exf|res,360,270,3|jpg,80,,1",
+    "old_price": "369 877 Kč",
+    "found_at": "02.12.2026 08:57",
+    "price_drop_at": "02.12.2026 08:57"
+  },
+  {
+    "id": "210317843",
+    "title": "Mazda 3 2.0 Skyactiv Sports-Line Aut.",
+    "price": "299 877 Kč",
+    "details": "2014  ·  128 100 km  ·  Benzín  ·  Automatická  ·  Ostrava-město  ·  AUTOHITY CZ s. r. o.",
+    "link": "https://www.sauto.cz/osobni/detail/mazda/3/210317843",
+    "image": "https://d19-a.sdn.cz/d_19/c_img_qA_C/nCTUX1iX5CoHumBEWgGcGZUM/0963.jpeg?fl=exf|res,360,270,3|jpg,80,,1",
+    "eq": [
+      "heated"
+    ],
+    "old_price": "319 877 Kč",
+    "found_at": "02.12.2026 08:57",
+    "price_drop_at": "02.12.2026 08:57"
+  },
+  {
+    "id": "211484835",
+    "title": "Volkswagen Golf VII Alltrack 2.0 TDI 135 kW",
+    "price": "268 000 Kč",
+    "details": "2015  ·  192 800 km  ·  Nafta  ·  Automatická  ·  Kladno  ·  Lemon Car Showroom",
+    "link": "https://www.sauto.cz/osobni/detail/volkswagen/golf/211484835",
+    "image": "https://d19-a.sdn.cz/d_19/c_img_qH_C/nPx0D3Tir8CJY3HBAQgIel5oH/46d9.jpeg?fl=exf|res,360,270,3|jpg,80,,1",
+    "old_price": "270 000 Kč",
+    "found_at": "02.12.2026 08:57",
+    "price_drop_at": "02.12.2026 08:57"
+  },
+  {
+    "id": "211193526",
+    "title": "Audi A3 2.0TDI QUATTRO MATRIX WEBASTO",
+    "price": "289 000 Kč",
+    "details": "2018  ·  183 648 km  ·  Nafta  ·  4×4  ·  Automatická  ·  Praha-východ  ·  Soukromý",
+    "link": "https://www.sauto.cz/osobni/detail/audi/a3/211193526",
+    "image": "https://d19-a.sdn.cz/d_19/c_img_qH_A/nQO0xPd86TCcWhaCNMsIPWA9w/8cb1.jpeg?fl=exf|res,360,270,3|jpg,80,,1",
+    "eq": [
+      "ambient",
+      "heated"
+    ],
+    "old_price": "309 000 Kč",
+    "found_at": "02.12.2026 08:57",
+    "price_drop_at": "02.12.2026 08:57"
+  },
+  {
+    "id": "211170831",
+    "title": "Mercedes-Benz Třídy A A200/100kW 4Matic AT",
+    "price": "269 900 Kč",
+    "details": "2016  ·  229 433 km  ·  Nafta  ·  4×4  ·  Automatická  ·  Hlavní město Praha  ·  Lenner Motors s.r.o. - prodej zánovních vozů",
+    "link": "https://www.sauto.cz/osobni/detail/mercedes-benz/tridy-a/211170831",
+    "image": "https://d19-a.sdn.cz/d_19/c_img_qF_B/nOdL4BtPEyvOo9G0MH3tPyb/4f98.jpeg?fl=exf|res,360,270,3|jpg,80,,1",
+    "eq": [
+      "heated"
+    ],
+    "old_price": "299 900 Kč",
+    "found_at": "02.12.2026 08:57",
+    "price_drop_at": "02.12.2026 08:57"
+  },
+  {
+    "id": "211358430",
+    "title": "Škoda Scala 1.5 TSI 110 kW, DSG, Style,DPH",
+    "price": "359 000 Kč",
+    "details": "2023  ·  117 830 km  ·  Benzín  ·  Automatická  ·  Zlín  ·  Soukromý",
+    "link": "https://www.sauto.cz/osobni/detail/skoda/scala/211358430",
+    "image": "https://d19-a.sdn.cz/d_19/c_img_qG_C/kb4JgeTdkC4TcluUMINCt1O/1417.jpeg?fl=exf|res,360,270,3|jpg,80,,1",
+    "eq": [
+      "carplay",
+      "ambient",
+      "heated"
+    ],
+    "old_price": "365 000 Kč",
+    "found_at": "02.12.2026 08:57",
+    "price_drop_at": "02.12.2026 08:57"
+  },
+  {
+    "id": "211388826",
+    "title": "Volkswagen Golf 1.6Tdi 81kw",
+    "price": "199 990 Kč",
+    "details": "2017  ·  173 379 km  ·  Nafta  ·  Automatická  ·  Karviná  ·  Soukromý",
+    "link": "https://www.sauto.cz/osobni/detail/volkswagen/golf/211388826",
+    "image": "https://d19-a.sdn.cz/d_19/c_img_qH_A/kb4JgeTdkDyuEmI41IIQ4ZFX/9ad9.jpeg?fl=exf|res,360,270,3|jpg,80,,1",
+    "eq": [
+      "carplay",
+      "heated"
+    ],
+    "old_price": "219 990 Kč",
+    "found_at": "02.12.2026 08:57",
+    "price_drop_at": "02.12.2026 08:57"
+  },
+  {
+    "id": "209351799",
+    "title": "Volkswagen Golf 1.6 TDI 81 kW Lounge",
+    "price": "149 900 Kč",
+    "details": "2015  ·  190 062 km  ·  Nafta  ·  Automatická  ·  Hlavní město Praha  ·  Direct auto I Zánovní a ojetá auta",
+    "link": "https://www.sauto.cz/osobni/detail/volkswagen/golf/209351799",
+    "image": "https://d19-a.sdn.cz/d_19/c_img_oe_B/nO1Ur3YPjBCBv9BDsxErd4AS/c10f.jpeg?fl=exf|res,360,270,3|jpg,80,,1",
+    "eq": [
+      "heated"
+    ],
+    "old_price": "159 900 Kč",
+    "found_at": "02.12.2026 08:57",
+    "price_drop_at": "02.12.2026 08:57"
+  },
+  {
+    "id": "211404726",
+    "title": "Seat Leon 2.0 TDI DSG 110kW Xcellence",
+    "price": "325 000 Kč",
+    "details": "2023  ·  151 000 km  ·  Nafta  ·  Automatická  ·  Uherské Hradiště  ·  ARAVER CZ člen skupiny AUTO UH s.r.o. - DWA",
+    "link": "https://www.sauto.cz/osobni/detail/seat/leon/211404726",
+    "image": "https://d19-a.sdn.cz/d_19/c_img_qH_A/nQO0xPd86TBgJSgD5IbISLE4R/392f.jpeg?fl=exf|res,360,270,3|jpg,80,,1",
+    "eq": [
+      "heated"
+    ],
+    "old_price": "339 900 Kč",
+    "found_at": "02.12.2026 08:57",
+    "price_drop_at": "02.12.2026 08:57"
+  },
+  {
+    "id": "211383729",
+    "title": "Seat Leon Style 2.0 TDI DSG 110kW",
+    "price": "325 000 Kč",
+    "details": "2023  ·  123 700 km  ·  Nafta  ·  Automatická  ·  Uherské Hradiště  ·  ARAVER CZ člen skupiny AUTO UH s.r.o. - DWA",
+    "link": "https://www.sauto.cz/osobni/detail/seat/leon/211383729",
+    "image": "https://d19-a.sdn.cz/d_19/c_img_qH_A/nQO0xPd86TBctrNIOniIQZJc1/a521.jpeg?fl=exf|res,360,270,3|jpg,80,,1",
+    "old_price": "339 900 Kč",
+    "found_at": "02.12.2026 08:57",
+    "price_drop_at": "02.12.2026 08:57"
+  },
+  {
+    "id": "211343532",
+    "title": "Volkswagen Golf 2.0TDI DSG Display LED Navi",
+    "price": "379 000 Kč",
+    "details": "2023  ·  109 000 km  ·  Nafta  ·  Automatická  ·  Most  ·  AutoOne.cz",
+    "link": "https://www.sauto.cz/osobni/detail/volkswagen/golf/211343532",
+    "image": "https://d19-a.sdn.cz/d_19/c_img_qG_C/nCXhmtHPUB854tBUnBILucwE/b59d.jpeg?fl=exf|res,360,270,3|jpg,80,,1",
+    "eq": [
+      "carplay",
+      "ambient",
+      "heated"
+    ],
+    "old_price": "399 000 Kč",
+    "found_at": "02.12.2026 08:57",
+    "price_drop_at": "02.12.2026 08:57"
+  },
+  {
+    "id": "210722648",
+    "title": "Seat Leon 1.6 TDI 77 kW DSG Style",
+    "price": "179 900 Kč",
+    "details": "2014  ·  219 720 km  ·  Nafta  ·  Automatická  ·  Hlavní město Praha  ·  Direct auto I Zánovní a ojetá auta",
+    "link": "https://www.sauto.cz/osobni/detail/seat/leon/210722648",
+    "image": "https://d19-a.sdn.cz/d_19/c_img_qG_B/nCR9NVflLChOIjxiWIFcQke/7aa0.jpeg?fl=exf|res,360,270,3|jpg,80,,1",
+    "eq": [
+      "heated"
+    ],
+    "old_price": "189 900 Kč",
+    "found_at": "02.12.2026 08:57",
+    "price_drop_at": "02.12.2026 08:57"
+  },
+  {
+    "id": "211266546",
+    "title": "Volkswagen Golf 2.0 TDi,Join,DSG,LED",
+    "price": "299 000 Kč",
+    "details": "2019  ·  139 193 km  ·  Nafta  ·  Automatická  ·  Hlavní město Praha  ·  Auto ESA",
+    "link": "https://www.sauto.cz/osobni/detail/volkswagen/golf/211266546",
+    "image": "https://d19-a.sdn.cz/d_19/c_img_qG_B/nCR9NVflLCnfP0BSHSIGKNCT/5f64.jpeg?fl=exf|res,360,270,3|jpg,80,,1",
+    "eq": [
+      "heated"
+    ],
+    "old_price": "309 000 Kč",
+    "found_at": "02.12.2026 08:57",
+    "price_drop_at": "02.12.2026 08:57"
+  },
+  {
+    "id": "211210866",
+    "title": "Mercedes-Benz CLA",
+    "price": "218 996 Kč",
+    "details": "2017  ·  196 671 km  ·  Benzín  ·  Automatická  ·  Brno-město  ·  Autorro.cz",
+    "link": "https://www.sauto.cz/osobni/detail/mercedes-benz/cla/211210866",
+    "image": "https://d19-a.sdn.cz/d_19/c_img_qG_A/kcKfrMAkFnIwlB1zH8TvuD/df9d.jpeg?fl=exf|res,360,270,3|jpg,80,,1",
+    "old_price": "219 446 Kč",
+    "found_at": "02.12.2026 08:57",
+    "price_drop_at": "02.12.2026 08:57"
+  },
+  {
+    "id": "211066602",
+    "title": "Volkswagen Golf TSI96 kW Comfortline 7DSG",
+    "price": "289 900 Kč",
+    "details": "2018  ·  108 164 km  ·  Benzín  ·  Automatická  ·  Hlavní město Praha  ·  Autosalon Klokočka Centrum s.r.o. - Centrum zánovních a ojetých vozů",
+    "link": "https://www.sauto.cz/osobni/detail/volkswagen/golf/211066602",
+    "image": "https://d19-a.sdn.cz/d_19/c_img_qH_A/nQO0xPd86TCl5yxBZWIVwh0p/0be7.jpeg?fl=exf|res,360,270,3|jpg,80,,1",
+    "old_price": "299 900 Kč",
+    "found_at": "02.12.2026 08:57",
+    "price_drop_at": "02.12.2026 08:57"
+  },
+  {
+    "id": "211017273",
+    "title": "Volkswagen Golf 2.0 TDI 110 kW Comfortline",
+    "price": "289 900 Kč",
+    "details": "2020  ·  195 232 km  ·  Nafta  ·  Automatická  ·  Hlavní město Praha  ·  Direct auto I Zánovní a ojetá auta",
+    "link": "https://www.sauto.cz/osobni/detail/volkswagen/golf/211017273",
+    "image": "https://d19-a.sdn.cz/d_19/c_img_qF_A/k0OqwCKRDbeZQXHHuQobI/d91b.jpeg?fl=exf|res,360,270,3|jpg,80,,1",
+    "eq": [
+      "heated"
+    ],
+    "old_price": "294 900 Kč",
+    "found_at": "02.12.2026 08:57",
+    "price_drop_at": "02.12.2026 08:57"
+  },
+  {
+    "id": "210752315",
+    "title": "BMW Řada 1 120d 140 kW xDrive M Sport",
+    "price": "329 900 Kč",
+    "details": "2015  ·  158 400 km  ·  Nafta  ·  4×4  ·  Automatická  ·  Hlavní město Praha  ·  Direct auto I Zánovní a ojetá auta",
+    "link": "https://www.sauto.cz/osobni/detail/bmw/rada-1/210752315",
+    "image": "https://d19-a.sdn.cz/d_19/c_img_qE_A/nPYADvcUkmBFAg3DsQHc2gpC/ab84.jpeg?fl=exf|res,360,270,3|jpg,80,,1",
+    "old_price": "344 900 Kč",
+    "found_at": "02.12.2026 08:57",
+    "price_drop_at": "02.12.2026 08:57"
+  },
+  {
+    "id": "210150776",
+    "title": "Volkswagen Golf 2.0TDi,Comfortline,DSG",
+    "price": "223 000 Kč",
+    "details": "2017  ·  175 844 km  ·  Nafta  ·  Automatická  ·  Hlavní město Praha  ·  Auto ESA",
+    "link": "https://www.sauto.cz/osobni/detail/volkswagen/golf/210150776",
+    "image": "https://d19-a.sdn.cz/d_19/c_img_qB_C/nO2CysqjGrRICCCyrGvzhQ6/5327.jpeg?fl=exf|res,360,270,3|jpg,80,,1",
+    "eq": [
+      "carplay",
+      "heated"
+    ],
+    "old_price": "232 000 Kč",
+    "found_at": "02.12.2026 08:57",
+    "price_drop_at": "02.12.2026 08:57"
+  },
+  {
+    "id": "209319582",
+    "title": "Seat Leon 2.0 TDi 4Drive,X-Perience",
+    "price": "229 000 Kč",
+    "details": "2015  ·  153 288 km  ·  Nafta  ·  4×4  ·  Automatická  ·  Hlavní město Praha  ·  Auto ESA",
+    "link": "https://www.sauto.cz/osobni/detail/seat/leon/209319582",
+    "image": "https://d19-a.sdn.cz/d_19/c_img_oe_B/nO1Ur3YPjBD7Q0hCi4EpU2EA/f5ef.jpeg?fl=exf|res,360,270,3|jpg,80,,1",
+    "eq": [
+      "heated"
+    ],
+    "old_price": "240 000 Kč",
+    "found_at": "02.12.2026 08:57",
+    "price_drop_at": "02.12.2026 08:57"
+  }
+]
