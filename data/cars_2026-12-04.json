@@ -344,5 +344,141 @@
     "old_price": "459 000 Kč",
     "found_at": "04.12.2026 09:44",
     "price_drop_at": "04.12.2026 09:44"
+  },
+  {
+    "id": "211573475",
+    "title": "Mercedes-Benz Třídy B 180 1.3T LED NAVI 1.MAJITEL ČR",
+    "price": "419 999 Kč",
+    "details": "2021  ·  59 640 km  ·  Benzín  ·  Automatická  ·  Hlavní město Praha  ·  MAMA CAR a.s.",
+    "link": "https://www.sauto.cz/osobni/detail/mercedes-benz/tridy-b/211573475",
+    "image": "https://d19-a.sdn.cz/d_19/c_img_qI_A/oPvYHKMQ9XBJJGeGTYIiwCTo/e627.jpeg?fl=exf|res,360,270,3|jpg,80,,1",
+    "eq": [
+      "carplay",
+      "heated"
+    ],
+    "found_at": "04.12.2026 20:01"
+  },
+  {
+    "id": "211573025",
+    "title": "Mini Cooper S All4 Clubman",
+    "price": "549 000 Kč",
+    "details": "2020  ·  39 498 km  ·  Benzín  ·  4×4  ·  Automatická  ·  Karlovy Vary  ·  BASE NEXT, s.r.o.",
+    "link": "https://www.sauto.cz/osobni/detail/mini/cooper-s/211573025",
+    "image": "https://d19-a.sdn.cz/d_19/c_img_qI_A/kcJT5HGapCLGEXBApIisskJ/4495.jpeg?fl=exf|res,360,270,3|jpg,80,,1",
+    "eq": [
+      "carplay",
+      "ambient",
+      "heated"
+    ],
+    "found_at": "04.12.2026 20:01"
+  },
+  {
+    "id": "211571192",
+    "title": "Mini Cooper John Cooper Works, Automat",
+    "price": "449 000 Kč",
+    "details": "2015  ·  53 432 km  ·  Benzín  ·  Automatická  ·  Brno-město  ·  RENOCAR BMW, MINI a BMW MOTORRAD",
+    "link": "https://www.sauto.cz/osobni/detail/mini/cooper/211571192",
+    "image": "https://d19-a.sdn.cz/d_19/c_img_qI_A/kcJT5HGapDnGE9vCIio60d/080f.jpeg?fl=exf|res,360,270,3|jpg,80,,1",
+    "eq": [
+      "heated"
+    ],
+    "found_at": "04.12.2026 20:01"
+  },
+  {
+    "id": "211570112",
+    "title": "BMW Řada 2 218i",
+    "price": "669 000 Kč",
+    "details": "2025  ·  32 500 km  ·  Benzín  ·  Automatická  ·  Hlavní město Praha  ·  BMW | MINI invelt Praha - ojeté vozy",
+    "link": "https://www.sauto.cz/osobni/detail/bmw/rada-2/211570112",
+    "image": "https://d19-a.sdn.cz/d_19/c_img_qI_A/kcJT5HGapCfxstGQIimTzD/46b7.jpeg?fl=exf|res,360,270,3|jpg,80,,1",
+    "eq": [
+      "carplay",
+      "heated"
+    ],
+    "found_at": "04.12.2026 20:01"
+  },
+  {
+    "id": "211569017",
+    "title": "BMW Řada 3 318i Touring M Shadow*Navi*",
+    "price": "676 390 Kč",
+    "details": "2024  ·  34 400 km  ·  Benzín  ·  Automatická  ·  Hlavní město Praha  ·  Auto Targa, s.r.o.",
+    "link": "https://www.sauto.cz/osobni/detail/bmw/rada-3/211569017",
+    "image": "https://d19-a.sdn.cz/d_19/c_img_qI_A/kcJT5HGapBWL8cC1VIiirnG/7e6b.jpeg?fl=exf|res,360,270,3|jpg,80,,1",
+    "eq": [
+      "carplay",
+      "heated"
+    ],
+    "found_at": "04.12.2026 20:01"
+  },
+  {
+    "id": "bmwojete:295004",
+    "title": "MINI John Cooper Works",
+    "price": "449 000 Kč",
+    "details": "2015  ·  53 432 km  ·  Benzín  ·  Renocar a.s., Brno",
+    "link": "https://nabidky.bmw.cz/ojete/hledat/detaily/295004/",
+    "image": "https://nabidky.bmw.cz/ojete/api/v1/ems/bmw-used-cs_CZ/vehicle/704/3badee93bb5066d1f934a160e74bf8ec/295004?2026-12-04T13:34:54+00:00",
+    "found_at": "04.12.2026 20:01"
+  },
+  {
+    "id": "210447017",
+    "title": "Mercedes-Benz GLA 250 4Matic 165kW",
+    "price": "654 000 Kč",
+    "details": "2021  ·  81 339 km  ·  Benzín  ·  4×4  ·  Automatická  ·  Hlavní město Praha  ·  AUTO JAROV",
+    "link": "https://www.sauto.cz/osobni/detail/mercedes-benz/gla/210447017",
+    "image": "https://d19-a.sdn.cz/d_19/c_img_qB_B/kcHp2YdDtCJexHTfGqMrU2/8a05.jpeg?fl=exf|res,360,270,3|jpg,80,,1",
+    "eq": [
+      "ambient",
+      "heated"
+    ],
+    "old_price": "669 900 Kč",
+    "found_at": "04.12.2026 20:01",
+    "price_drop_at": "04.12.2026 20:01"
+  },
+  {
+    "id": "211400571",
+    "title": "Mercedes-Benz CLA 200 SB záruka 2029",
+    "price": "590 000 Kč",
+    "details": "2024  ·  35 255 km  ·  Benzín  ·  Automatická  ·  Hlavní město Praha  ·  Soukromý",
+    "link": "https://www.sauto.cz/osobni/detail/mercedes-benz/cla/211400571",
+    "image": "https://d19-a.sdn.cz/d_19/c_img_qH_A/nQO0xPd86TBVyhhDZaIRrVcq/1a10.jpeg?fl=exf|res,360,270,3|jpg,80,,1",
+    "eq": [
+      "carplay",
+      "ambient",
+      "heated"
+    ],
+    "old_price": "619 000 Kč",
+    "found_at": "04.12.2026 20:01",
+    "price_drop_at": "04.12.2026 20:01"
+  },
+  {
+    "id": "211120215",
+    "title": "Mercedes-Benz GLA 180d*CZ*DPH*LED*",
+    "price": "639 999 Kč",
+    "details": "2023  ·  40 000 km  ·  Nafta  ·  Automatická  ·  Praha-východ  ·  GP Cars - Kvalitní vozy se zárukou",
+    "link": "https://www.sauto.cz/osobni/detail/mercedes-benz/gla/211120215",
+    "image": "https://d19-a.sdn.cz/d_19/c_img_qF_B/nOdL4BtPEyD4lWfCczHy2z1y/8f3f.jpeg?fl=exf|res,360,270,3|jpg,80,,1",
+    "eq": [
+      "carplay",
+      "heated"
+    ],
+    "old_price": "649 999 Kč",
+    "found_at": "04.12.2026 20:01",
+    "price_drop_at": "04.12.2026 20:01"
+  },
+  {
+    "id": "210868181",
+    "title": "BMW rad 3 Touring",
+    "price": "681 137 Kč",
+    "details": "2023  ·  63 106 km  ·  Nafta  ·  4×4  ·  Automatická  ·  Brno-město  ·  Autorro.cz",
+    "link": "https://www.sauto.cz/osobni/detail/bmw/ostatni/210868181",
+    "image": "https://d19-a.sdn.cz/d_19/c_img_qE_A/kO7lxrd9zlCcay5VnzHYVeKY/fb51.jpeg?fl=exf|res,360,270,3|jpg,80,,1",
+    "eq": [
+      "carplay",
+      "ambient",
+      "heated"
+    ],
+    "old_price": "681 277 Kč",
+    "found_at": "04.12.2026 20:01",
+    "price_drop_at": "04.12.2026 20:01"
   }
 ]
