@@ -1,0 +1,45 @@
+[
+  {
+    "id": "211567484",
+    "title": "Volkswagen Transporter T5.1 2.0 TDI/2009/75KW/DPH",
+    "price": "119 990 Kč",
+    "details": "2009  ·  228 300 km  ·  Nafta  ·  Manuální  ·  Plzeň-město  ·  Soukromý",
+    "link": "https://www.sauto.cz/uzitkova/detail/volkswagen/transporter/211567484",
+    "image": "https://d19-a.sdn.cz/d_19/c_img_qI_A/n10alaFkD9XNhBYRIiUvmq/4ded.jpeg?fl=exf|res,360,270,3|jpg,80,,1",
+    "found_at": "04.12.2026 09:44"
+  },
+  {
+    "id": "211565969",
+    "title": "Ford Transit 2.2TDCI DPH 1MAJ.TAŽNÉ ZAŘ. ČR",
+    "price": "79 999 Kč",
+    "details": "2015  ·  281 587 km  ·  Nafta  ·  Manuální  ·  Hlavní město Praha  ·  MAMA CAR a.s.",
+    "link": "https://www.sauto.cz/uzitkova/detail/ford/transit/211565969",
+    "image": "https://d19-a.sdn.cz/d_19/c_img_qI_A/kcJT5HGapBZlqzhpIiIbGZ/08f1.jpeg?fl=exf|res,360,270,3|jpg,80,,1",
+    "eq": [
+      "heated"
+    ],
+    "found_at": "04.12.2026 09:44"
+  },
+  {
+    "id": "211418697",
+    "title": "Peugeot Boxer L4 H2",
+    "price": "99 900 Kč",
+    "details": "2015  ·  250 000 km  ·  Nafta  ·  Manuální  ·  Hlavní město Praha  ·  AB auto",
+    "link": "https://www.sauto.cz/uzitkova/detail/peugeot/boxer/211418697",
+    "image": "https://d19-a.sdn.cz/d_19/c_img_qH_A/kb4JgeTdkBQkMFKCMkIUA6V7/84c0.jpeg?fl=exf|res,360,270,3|jpg,80,,1",
+    "old_price": "119 900 Kč",
+    "found_at": "04.12.2026 09:44",
+    "price_drop_at": "04.12.2026 09:44"
+  },
+  {
+    "id": "207640750",
+    "title": "Volkswagen Crafter 2.0TDI-CHLADÁK+MRAZAK-10X-BOX",
+    "price": "98 000 Kč",
+    "details": "2011  ·  298 000 km  ·  Nafta  ·  Manuální  ·  Mladá Boleslav  ·  AGRTIS2 s.r.o. - Autogratis",
+    "link": "https://www.sauto.cz/uzitkova/detail/volkswagen/crafter/207640750",
+    "image": "https://d19-a.sdn.cz/d_19/c_img_m3_B/nPt0vAiT3tDnxEcSkBpP9mn/7e65.jpeg?fl=exf|res,360,270,3|jpg,80,,1",
+    "old_price": "100 000 Kč",
+    "found_at": "04.12.2026 09:44",
+    "price_drop_at": "04.12.2026 09:44"
+  }
+]
