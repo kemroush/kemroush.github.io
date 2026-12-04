@@ -7,57 +7,57 @@
   "items": {
     "lego_set:40504-1:new": {
       "error": "chybí BrickLink klíče v GitHub secrets",
-      "error_at": "2026-12-03T05:18+01:00",
+      "error_at": "2026-12-04T06:33+01:00",
       "name": "A Minifigure Tribute"
     },
     "lego_set:40547-1:new": {
       "error": "chybí BrickLink klíče v GitHub secrets",
-      "error_at": "2026-12-03T05:18+01:00",
+      "error_at": "2026-12-04T06:33+01:00",
       "name": "Obi-Wan Kenobi & Darth Vader"
     },
     "lego_set:40552-1:new": {
       "error": "chybí BrickLink klíče v GitHub secrets",
-      "error_at": "2026-12-03T05:18+01:00",
+      "error_at": "2026-12-04T06:33+01:00",
       "name": "Buzz Lightyear"
     },
     "lego_set:40616-1:new": {
       "error": "chybí BrickLink klíče v GitHub secrets",
-      "error_at": "2026-12-03T05:18+01:00",
+      "error_at": "2026-12-04T06:33+01:00",
       "name": "Harry Potter & Cho Chang"
     },
     "lego_set:40617-1:new": {
       "error": "chybí BrickLink klíče v GitHub secrets",
-      "error_at": "2026-12-03T05:18+01:00",
+      "error_at": "2026-12-04T06:33+01:00",
       "name": "Draco Malfoy & Cedric Diggory"
     },
     "lego_set:40630-1:new": {
       "error": "chybí BrickLink klíče v GitHub secrets",
-      "error_at": "2026-12-03T05:18+01:00",
+      "error_at": "2026-12-04T06:33+01:00",
       "name": "Frodo & Gollum"
     },
     "lego_set:40631-1:new": {
       "error": "chybí BrickLink klíče v GitHub secrets",
-      "error_at": "2026-12-03T05:18+01:00",
+      "error_at": "2026-12-04T06:33+01:00",
       "name": "Gandalf the Grey & Balrog"
     },
     "lego_set:40632-1:new": {
       "error": "chybí BrickLink klíče v GitHub secrets",
-      "error_at": "2026-12-03T05:18+01:00",
+      "error_at": "2026-12-04T06:33+01:00",
       "name": "Aragorn & Arwen"
     },
     "lego_set:40669-1:new": {
       "error": "chybí BrickLink klíče v GitHub secrets",
-      "error_at": "2026-12-03T05:18+01:00",
+      "error_at": "2026-12-04T06:33+01:00",
       "name": "Iron Man MK5"
     },
     "lego_set:40671-1:new": {
       "error": "chybí BrickLink klíče v GitHub secrets",
-      "error_at": "2026-12-03T05:18+01:00",
+      "error_at": "2026-12-04T06:33+01:00",
       "name": "Potted Groot"
     },
     "lego_set:40751-1:new": {
       "error": "chybí BrickLink klíče v GitHub secrets",
-      "error_at": "2026-12-03T05:18+01:00",
+      "error_at": "2026-12-04T06:33+01:00",
       "name": "Legolas & Gimli"
     },
     "pokemon_sealed:593355:new": {
@@ -65,13 +65,13 @@
         {
           "basis": "TCGplayer – tržní cena (US trh)",
           "currency": "USD",
-          "czk": 2873,
-          "orig": 128.26,
+          "czk": 2881,
+          "orig": 128.16,
           "source": "tcgplayer"
         }
       ],
       "basis": "Cardmarket – cenový trend (EU trh)",
-      "checked": "2026-12-03T05:18+01:00",
+      "checked": "2026-12-04T06:33+01:00",
       "currency": "EUR",
       "czk": 3230,
       "error": null,
@@ -111,6 +111,10 @@
         [
           "2026-12-03",
           3230
+        ],
+        [
+          "2026-12-04",
+          3230
         ]
       ],
       "image": "https://tcgplayer-cdn.tcgplayer.com/product/593355_200w.jpg",
@@ -124,13 +128,13 @@
         {
           "basis": "TCGplayer – tržní cena (US trh)",
           "currency": "USD",
-          "czk": 2129,
-          "orig": 95.05,
+          "czk": 2153,
+          "orig": 95.77,
           "source": "tcgplayer"
         }
       ],
       "basis": "Cardmarket – cenový trend (EU trh)",
-      "checked": "2026-12-03T05:18+01:00",
+      "checked": "2026-12-04T06:33+01:00",
       "currency": "EUR",
       "czk": 1595,
       "error": null,
@@ -170,6 +174,10 @@
         [
           "2026-12-03",
           1595
+        ],
+        [
+          "2026-12-04",
+          1595
         ]
       ],
       "image": "https://tcgplayer-cdn.tcgplayer.com/product/593356_200w.jpg",
@@ -183,13 +191,13 @@
         {
           "basis": "TCGplayer – tržní cena (US trh)",
           "currency": "USD",
-          "czk": 851,
-          "orig": 37.97,
+          "czk": 842,
+          "orig": 37.44,
           "source": "tcgplayer"
         }
       ],
       "basis": "Cardmarket – cenový trend (EU trh)",
-      "checked": "2026-12-03T05:18+01:00",
+      "checked": "2026-12-04T06:33+01:00",
       "currency": "EUR",
       "czk": 879,
       "error": null,
@@ -229,6 +237,10 @@
         [
           "2026-12-03",
           879
+        ],
+        [
+          "2026-12-04",
+          879
         ]
       ],
       "image": "https://tcgplayer-cdn.tcgplayer.com/product/593359_200w.jpg",
@@ -239,37 +251,37 @@
     }
   },
   "rates": {
-    "AUD": 14.845,
-    "BRL": 4.004,
-    "CAD": 15.719,
-    "CHF": 26.394,
-    "CNY": 3.364,
+    "AUD": 14.872,
+    "BRL": 4.003,
+    "CAD": 15.759,
+    "CHF": 26.498,
+    "CNY": 3.376,
     "DKK": 3.256,
     "EUR": 24.335,
-    "GBP": 29.179,
-    "HKD": 2.858,
-    "HUF": 0.066,
+    "GBP": 29.177,
+    "HKD": 2.87,
+    "HUF": 0.0659,
     "IDR": 0.0012,
-    "ILS": 6.869,
-    "INR": 0.2409,
+    "ILS": 6.878,
+    "INR": 0.2418,
     "ISK": 0.1776,
-    "JPY": 0.1391,
-    "KRW": 0.0169,
-    "MXN": 1.142,
-    "MYR": 5.381,
+    "JPY": 0.1401,
+    "KRW": 0.017,
+    "MXN": 1.143,
+    "MYR": 5.393,
     "NOK": 2.278,
-    "NZD": 12.153,
-    "PHP": 0.3501,
-    "PLN": 5.502,
-    "RON": 4.558,
+    "NZD": 12.142,
+    "PHP": 0.3508,
+    "PLN": 5.49,
+    "RON": 4.555,
     "SEK": 2.167,
-    "SGD": 17.308,
-    "THB": 0.6582,
-    "TRY": 0.4404,
-    "USD": 22.4,
-    "XDR": 30.041,
-    "ZAR": 1.286,
-    "date": "02.12.2026"
+    "SGD": 17.374,
+    "THB": 0.6648,
+    "TRY": 0.4418,
+    "USD": 22.479,
+    "XDR": 30.08,
+    "ZAR": 1.296,
+    "date": "03.12.2026"
   },
   "tcg_groups": {
     "593355": [
@@ -285,5 +297,5 @@
       23821
     ]
   },
-  "updated": "2026-12-03T05:18+01:00"
+  "updated": "2026-12-04T06:33+01:00"
 }
