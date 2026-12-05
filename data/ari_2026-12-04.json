@@ -416,5 +416,21 @@
     "old_price": "334 900 Kč",
     "found_at": "04.12.2026 20:01",
     "price_drop_at": "04.12.2026 20:01"
+  },
+  {
+    "id": "211395621",
+    "title": "Toyota Corolla 1.8",
+    "price": "380 000 Kč",
+    "details": "2019  ·  130 000 km  ·  Hybridní  ·  Automatická  ·  Sokolov  ·  Soukromý",
+    "link": "https://www.sauto.cz/osobni/detail/toyota/corolla/211395621",
+    "image": "https://d19-a.sdn.cz/d_19/c_img_qH_A/nQO0xPd86TkUyxDSIPIRQ1tF/4083.jpeg?fl=exf|res,360,270,3|jpg,80,,1",
+    "eq": [
+      "carplay",
+      "ambient",
+      "heated"
+    ],
+    "old_price": "390 000 Kč",
+    "found_at": "05.12.2026 02:46",
+    "price_drop_at": "05.12.2026 02:46"
   }
 ]
