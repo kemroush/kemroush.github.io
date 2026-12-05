@@ -7,57 +7,57 @@
   "items": {
     "lego_set:40504-1:new": {
       "error": "chybí BrickLink klíče v GitHub secrets",
-      "error_at": "2026-12-04T06:33+01:00",
+      "error_at": "2026-12-05T14:43+01:00",
       "name": "A Minifigure Tribute"
     },
     "lego_set:40547-1:new": {
       "error": "chybí BrickLink klíče v GitHub secrets",
-      "error_at": "2026-12-04T06:33+01:00",
+      "error_at": "2026-12-05T14:43+01:00",
       "name": "Obi-Wan Kenobi & Darth Vader"
     },
     "lego_set:40552-1:new": {
       "error": "chybí BrickLink klíče v GitHub secrets",
-      "error_at": "2026-12-04T06:33+01:00",
+      "error_at": "2026-12-05T14:43+01:00",
       "name": "Buzz Lightyear"
     },
     "lego_set:40616-1:new": {
       "error": "chybí BrickLink klíče v GitHub secrets",
-      "error_at": "2026-12-04T06:33+01:00",
+      "error_at": "2026-12-05T14:43+01:00",
       "name": "Harry Potter & Cho Chang"
     },
     "lego_set:40617-1:new": {
       "error": "chybí BrickLink klíče v GitHub secrets",
-      "error_at": "2026-12-04T06:33+01:00",
+      "error_at": "2026-12-05T14:43+01:00",
       "name": "Draco Malfoy & Cedric Diggory"
     },
     "lego_set:40630-1:new": {
       "error": "chybí BrickLink klíče v GitHub secrets",
-      "error_at": "2026-12-04T06:33+01:00",
+      "error_at": "2026-12-05T14:43+01:00",
       "name": "Frodo & Gollum"
     },
     "lego_set:40631-1:new": {
       "error": "chybí BrickLink klíče v GitHub secrets",
-      "error_at": "2026-12-04T06:33+01:00",
+      "error_at": "2026-12-05T14:43+01:00",
       "name": "Gandalf the Grey & Balrog"
     },
     "lego_set:40632-1:new": {
       "error": "chybí BrickLink klíče v GitHub secrets",
-      "error_at": "2026-12-04T06:33+01:00",
+      "error_at": "2026-12-05T14:43+01:00",
       "name": "Aragorn & Arwen"
     },
     "lego_set:40669-1:new": {
       "error": "chybí BrickLink klíče v GitHub secrets",
-      "error_at": "2026-12-04T06:33+01:00",
+      "error_at": "2026-12-05T14:43+01:00",
       "name": "Iron Man MK5"
     },
     "lego_set:40671-1:new": {
       "error": "chybí BrickLink klíče v GitHub secrets",
-      "error_at": "2026-12-04T06:33+01:00",
+      "error_at": "2026-12-05T14:43+01:00",
       "name": "Potted Groot"
     },
     "lego_set:40751-1:new": {
       "error": "chybí BrickLink klíče v GitHub secrets",
-      "error_at": "2026-12-04T06:33+01:00",
+      "error_at": "2026-12-05T14:43+01:00",
       "name": "Legolas & Gimli"
     },
     "pokemon_sealed:593355:new": {
@@ -65,15 +65,15 @@
         {
           "basis": "TCGplayer – tržní cena (US trh)",
           "currency": "USD",
-          "czk": 2881,
-          "orig": 128.16,
+          "czk": 2815,
+          "orig": 124.62,
           "source": "tcgplayer"
         }
       ],
       "basis": "Cardmarket – cenový trend (EU trh)",
-      "checked": "2026-12-04T06:33+01:00",
+      "checked": "2026-12-05T14:43+01:00",
       "currency": "EUR",
-      "czk": 3230,
+      "czk": 3295,
       "error": null,
       "history": [
         [
@@ -115,11 +115,15 @@
         [
           "2026-12-04",
           3230
+        ],
+        [
+          "2026-12-05",
+          3295
         ]
       ],
       "image": "https://tcgplayer-cdn.tcgplayer.com/product/593355_200w.jpg",
       "name": "Prismatic Evolutions Elite Trainer Box",
-      "orig": 132.74,
+      "orig": 135.05,
       "source": "cardmarket",
       "url": null
     },
@@ -128,15 +132,15 @@
         {
           "basis": "TCGplayer – tržní cena (US trh)",
           "currency": "USD",
-          "czk": 2153,
-          "orig": 95.77,
+          "czk": 2166,
+          "orig": 95.89,
           "source": "tcgplayer"
         }
       ],
       "basis": "Cardmarket – cenový trend (EU trh)",
-      "checked": "2026-12-04T06:33+01:00",
+      "checked": "2026-12-05T14:43+01:00",
       "currency": "EUR",
-      "czk": 1595,
+      "czk": 1654,
       "error": null,
       "history": [
         [
@@ -178,11 +182,15 @@
         [
           "2026-12-04",
           1595
+        ],
+        [
+          "2026-12-05",
+          1654
         ]
       ],
       "image": "https://tcgplayer-cdn.tcgplayer.com/product/593356_200w.jpg",
       "name": "Prismatic Evolutions Binder Collection",
-      "orig": 65.54,
+      "orig": 67.79,
       "source": "cardmarket",
       "url": null
     },
@@ -191,15 +199,15 @@
         {
           "basis": "TCGplayer – tržní cena (US trh)",
           "currency": "USD",
-          "czk": 842,
-          "orig": 37.44,
+          "czk": 843,
+          "orig": 37.33,
           "source": "tcgplayer"
         }
       ],
       "basis": "Cardmarket – cenový trend (EU trh)",
-      "checked": "2026-12-04T06:33+01:00",
+      "checked": "2026-12-05T14:43+01:00",
       "currency": "EUR",
-      "czk": 879,
+      "czk": 905,
       "error": null,
       "history": [
         [
@@ -241,47 +249,51 @@
         [
           "2026-12-04",
           879
+        ],
+        [
+          "2026-12-05",
+          905
         ]
       ],
       "image": "https://tcgplayer-cdn.tcgplayer.com/product/593359_200w.jpg",
       "name": "Prismatic Evolutions Poster Collection",
-      "orig": 36.12,
+      "orig": 37.11,
       "source": "cardmarket",
       "url": null
     }
   },
   "rates": {
-    "AUD": 14.872,
-    "BRL": 4.003,
-    "CAD": 15.759,
-    "CHF": 26.498,
-    "CNY": 3.376,
-    "DKK": 3.256,
-    "EUR": 24.335,
-    "GBP": 29.177,
-    "HKD": 2.87,
-    "HUF": 0.0659,
+    "AUD": 14.836,
+    "BRL": 3.963,
+    "CAD": 15.834,
+    "CHF": 26.454,
+    "CNY": 3.387,
+    "DKK": 3.265,
+    "EUR": 24.4,
+    "GBP": 29.254,
+    "HKD": 2.884,
+    "HUF": 0.066,
     "IDR": 0.0012,
-    "ILS": 6.878,
-    "INR": 0.2418,
-    "ISK": 0.1776,
-    "JPY": 0.1401,
-    "KRW": 0.017,
-    "MXN": 1.143,
-    "MYR": 5.393,
-    "NOK": 2.278,
-    "NZD": 12.142,
-    "PHP": 0.3508,
-    "PLN": 5.49,
-    "RON": 4.555,
-    "SEK": 2.167,
-    "SGD": 17.374,
-    "THB": 0.6648,
-    "TRY": 0.4418,
-    "USD": 22.479,
-    "XDR": 30.08,
-    "ZAR": 1.296,
-    "date": "03.12.2026"
+    "ILS": 6.875,
+    "INR": 0.243,
+    "ISK": 0.1781,
+    "JPY": 0.1403,
+    "KRW": 0.0171,
+    "MXN": 1.141,
+    "MYR": 5.394,
+    "NOK": 2.27,
+    "NZD": 12.128,
+    "PHP": 0.3527,
+    "PLN": 5.485,
+    "RON": 4.563,
+    "SEK": 2.171,
+    "SGD": 17.424,
+    "THB": 0.6632,
+    "TRY": 0.443,
+    "USD": 22.589,
+    "XDR": 30.199,
+    "ZAR": 1.292,
+    "date": "04.12.2026"
   },
   "tcg_groups": {
     "593355": [
@@ -297,5 +309,5 @@
       23821
     ]
   },
-  "updated": "2026-12-04T06:33+01:00"
+  "updated": "2026-12-05T14:43+01:00"
 }
