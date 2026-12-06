@@ -167,5 +167,52 @@
     "old_price": "369 000 Kč",
     "found_at": "05.12.2026 16:33",
     "price_drop_at": "05.12.2026 16:33"
+  },
+  {
+    "id": "211574951",
+    "title": "Toyota Auris 1.8 hybrid, touring sport,eCVT",
+    "price": "292 000 Kč",
+    "details": "2015  ·  109 000 km  ·  Benzín  ·  Automatická  ·  Brno-město  ·  Soukromý",
+    "link": "https://www.sauto.cz/osobni/detail/toyota/auris/211574951",
+    "image": "https://d19-a.sdn.cz/d_19/c_img_qI_A/oPvYHKMQ9Xv5GIK0nIjUeDF/d1a9.jpeg?fl=exf|res,360,270,3|jpg,80,,1",
+    "found_at": "06.12.2026 01:57"
+  },
+  {
+    "id": "211575026",
+    "title": "Volkswagen Golf 1.6 TDI",
+    "price": "172 200 Kč",
+    "details": "2015  ·  191 000 km  ·  Nafta  ·  Automatická  ·  Pardubice  ·  Soukromý",
+    "link": "https://www.sauto.cz/osobni/detail/volkswagen/golf/211575026",
+    "image": "https://d19-a.sdn.cz/d_19/c_img_qI_A/n10alaFkBvRVLHP5IjRhkS/7e7f.jpeg?fl=exf|res,360,270,3|jpg,80,,1",
+    "found_at": "06.12.2026 01:57"
+  },
+  {
+    "id": "211345530",
+    "title": "Volkswagen Golf 2.0TD.,AT,ZÁRUKA,ACC",
+    "price": "399 000 Kč",
+    "details": "2023  ·  86 000 km  ·  Nafta  ·  Automatická  ·  Třebíč  ·  Ekonomické vozy s.r.o.",
+    "link": "https://www.sauto.cz/osobni/detail/volkswagen/golf/211345530",
+    "image": "https://d19-a.sdn.cz/d_19/c_img_qH_A/nQO0xPd86TBSHZcDQNgIQrfoy/adc7.jpeg?fl=exf|res,360,270,3|jpg,80,,1",
+    "eq": [
+      "carplay",
+      "ambient"
+    ],
+    "found_at": "06.12.2026 01:57"
+  },
+  {
+    "id": "209903625",
+    "title": "Seat Leon ST FR 2,0TDi 110kw DSG 18ALU",
+    "price": "249 990 Kč",
+    "details": "2020  ·  196 806 km  ·  Nafta  ·  Automatická  ·  Sokolov  ·  Milan Novotný - NCAR",
+    "link": "https://www.sauto.cz/osobni/detail/seat/leon/209903625",
+    "image": "https://d19-a.sdn.cz/d_19/c_img_p9_A/kY1K2LlXQDm6hJGQSF7GbgV/84af.jpeg?fl=exf|res,360,270,3|jpg,80,,1",
+    "eq": [
+      "carplay",
+      "ambient",
+      "heated"
+    ],
+    "old_price": "259 990 Kč",
+    "found_at": "06.12.2026 01:57",
+    "price_drop_at": "06.12.2026 01:57"
   }
 ]
