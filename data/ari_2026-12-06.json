@@ -1,0 +1,71 @@
+[
+  {
+    "id": "211577039",
+    "title": "Mercedes-Benz CLA 200 d, automat, tempomat",
+    "price": "300 000 Kč",
+    "details": "2017  ·  223 000 km  ·  Nafta  ·  Automatická  ·  Hlavní město Praha  ·  Soukromý",
+    "link": "https://www.sauto.cz/osobni/detail/mercedes-benz/cla/211577039",
+    "image": "https://d19-a.sdn.cz/d_19/c_img_qI_A/n10alaFkB3Uh3NaGIjzvtr/b0c8.jpeg?fl=exf|res,360,270,3|jpg,80,,1",
+    "eq": [
+      "carplay",
+      "heated"
+    ],
+    "found_at": "06.12.2026 16:36"
+  },
+  {
+    "id": "211576904",
+    "title": "Mercedes-Benz CLA 220 CDI 130 kW Shooting Brake",
+    "price": "339 900 Kč",
+    "details": "2015  ·  154 100 km  ·  Nafta  ·  Automatická  ·  Hlavní město Praha  ·  Direct auto I Zánovní a ojetá auta",
+    "link": "https://www.sauto.cz/osobni/detail/mercedes-benz/cla/211576904",
+    "image": "https://d19-a.sdn.cz/d_19/c_img_qI_A/kcJT5HGapDsH6mJFoIjyll0/1839.jpeg?fl=exf|res,360,270,3|jpg,80,,1",
+    "eq": [
+      "heated"
+    ],
+    "found_at": "06.12.2026 16:36"
+  },
+  {
+    "id": "211575929",
+    "title": "Seat Leon FR 2.0TDi 110kW DSG ST KŮŽE",
+    "price": "337 900 Kč",
+    "details": "2022  ·  187 800 km  ·  Nafta  ·  Automatická  ·  Šumperk  ·  Auto KLENOT - prověřené vozy se zárukou",
+    "link": "https://www.sauto.cz/osobni/detail/seat/leon/211575929",
+    "image": "https://d19-a.sdn.cz/d_19/c_img_qI_A/oPvYHKMQ9X4WaKNHTIjhuQm/6f2c.jpeg?fl=exf|res,360,270,3|jpg,80,,1",
+    "eq": [
+      "carplay",
+      "ambient",
+      "heated"
+    ],
+    "found_at": "06.12.2026 16:36"
+  },
+  {
+    "id": "209978832",
+    "title": "Mercedes-Benz Třídy A Mercedes A180d ZÁRUKA, ODPOČET",
+    "price": "375 000 Kč",
+    "details": "2021  ·  140 652 km  ·  Nafta  ·  Automatická  ·  Hodonín  ·  Soukromý",
+    "link": "https://www.sauto.cz/osobni/detail/mercedes-benz/tridy-a/209978832",
+    "image": "https://d19-a.sdn.cz/d_19/c_img_p8_B/kY1K2LlXQDnuVLFKQF48AZK/f655.jpeg?fl=exf|res,360,270,3|jpg,80,,1",
+    "eq": [
+      "ambient",
+      "heated"
+    ],
+    "old_price": "380 000 Kč",
+    "found_at": "06.12.2026 16:36",
+    "price_drop_at": "06.12.2026 16:36"
+  },
+  {
+    "id": "211181367",
+    "title": "Volkswagen Golf",
+    "price": "299 999 Kč",
+    "details": "2017  ·  111 443 km  ·  Benzín  ·  Automatická  ·  Písek  ·  Soukromý",
+    "link": "https://www.sauto.cz/osobni/detail/volkswagen/golf/211181367",
+    "image": "https://d19-a.sdn.cz/d_19/c_img_qF_C/nOdL4BtPEyBuWMSURH5j0PE/8dc2.jpeg?fl=exf|res,360,270,3|jpg,80,,1",
+    "eq": [
+      "carplay",
+      "heated"
+    ],
+    "old_price": "320 000 Kč",
+    "found_at": "06.12.2026 16:36",
+    "price_drop_at": "06.12.2026 16:36"
+  }
+]
