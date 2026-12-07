@@ -67,5 +67,34 @@
     "old_price": "320 000 Kč",
     "found_at": "06.12.2026 16:36",
     "price_drop_at": "06.12.2026 16:36"
+  },
+  {
+    "id": "211382082",
+    "title": "Toyota C-HR Toyota C-HR 1.8",
+    "price": "379 000 Kč",
+    "details": "2019  ·  101 000 km  ·  Benzín  ·  Automatická  ·  Břeclav  ·  Soukromý",
+    "link": "https://www.sauto.cz/osobni/detail/toyota/c-hr/211382082",
+    "image": "https://d19-a.sdn.cz/d_19/c_img_qH_A/kb4JgeTdkC4TclDM9hIQDwCl/6463.jpeg?fl=exf|res,360,270,3|jpg,80,,1",
+    "eq": [
+      "ambient",
+      "heated"
+    ],
+    "old_price": "389 000 Kč",
+    "found_at": "07.12.2026 02:11",
+    "price_drop_at": "07.12.2026 02:11"
+  },
+  {
+    "id": "210914202",
+    "title": "Volkswagen Golf 2.0TDi, LIFE, DSG, LED, ACC",
+    "price": "375 000 Kč",
+    "details": "2021  ·  117 000 km  ·  Nafta  ·  Automatická  ·  Liberec  ·  AUTOGARDEN, s.r.o.",
+    "link": "https://www.sauto.cz/osobni/detail/volkswagen/golf/210914202",
+    "image": "https://d19-a.sdn.cz/d_19/c_img_qE_A/kPVqmweP7JBcGUhWzHdWQf3/5f93.jpeg?fl=exf|res,360,270,3|jpg,80,,1",
+    "eq": [
+      "carplay"
+    ],
+    "old_price": "388 000 Kč",
+    "found_at": "07.12.2026 02:11",
+    "price_drop_at": "07.12.2026 02:11"
   }
 ]
