@@ -1,0 +1,84 @@
+[
+  {
+    "id": "211584044",
+    "title": "Škoda Scala 1.5TSi 110kW DSG STYLE ČR -DPH",
+    "price": "299 800 Kč",
+    "details": "2023  ·  200 000 km  ·  Benzín  ·  Automatická  ·  Šumperk  ·  Auto KLENOT - prověřené vozy se zárukou",
+    "link": "https://www.sauto.cz/osobni/detail/skoda/scala/211584044",
+    "image": "https://d19-a.sdn.cz/d_19/c_img_qI_A/oO2vAwAnTpBgR54CTTIkuIZD/b8e1.jpeg?fl=exf|res,360,270,3|jpg,80,,1",
+    "eq": [
+      "carplay"
+    ],
+    "found_at": "08.12.2026 07:26"
+  },
+  {
+    "id": "211583843",
+    "title": "Hyundai i20 1.4i,ČR",
+    "price": "110 000 Kč",
+    "details": "2014  ·  170 406 km  ·  Benzín  ·  Automatická  ·  Hlavní město Praha  ·  Auto ESA",
+    "link": "https://www.sauto.cz/osobni/detail/hyundai/i20/211583843",
+    "image": "https://d19-a.sdn.cz/d_19/c_img_qI_A/kcJT5HGapB6X1JP1DIklfyI/bacf.jpeg?fl=exf|res,360,270,3|jpg,80,,1",
+    "found_at": "08.12.2026 07:26"
+  },
+  {
+    "id": "211382097",
+    "title": "Seat Leon Seat Leon 2.0 TSI, Xcellence",
+    "price": "300 000 Kč",
+    "details": "2019  ·  184 218 km  ·  Benzín  ·  Automatická  ·  Most  ·  Soukromý",
+    "link": "https://www.sauto.cz/osobni/detail/seat/leon/211382097",
+    "image": "https://d19-a.sdn.cz/d_19/c_img_qH_A/nQO0xPd86TDi9WNDN6MIQDm1b/2b11.jpeg?fl=exf|res,360,270,3|jpg,80,,1",
+    "eq": [
+      "ambient",
+      "heated"
+    ],
+    "old_price": "310 000 Kč",
+    "found_at": "08.12.2026 07:26",
+    "price_drop_at": "08.12.2026 07:26"
+  },
+  {
+    "id": "211453203",
+    "title": "Seat Leon 2.0 TDI, Fr",
+    "price": "315 900 Kč",
+    "details": "2021  ·  162 000 km  ·  Nafta  ·  Automatická  ·  Hlavní město Praha  ·  Soukromý",
+    "link": "https://www.sauto.cz/osobni/detail/seat/leon/211453203",
+    "image": "https://d19-a.sdn.cz/d_19/c_img_qH_B/nQO0xPd86TCEwoKC3zpIXBow1/3c8b.jpeg?fl=exf|res,360,270,3|jpg,80,,1",
+    "eq": [
+      "carplay",
+      "ambient",
+      "heated"
+    ],
+    "old_price": "345 900 Kč",
+    "found_at": "08.12.2026 07:26",
+    "price_drop_at": "08.12.2026 07:26"
+  },
+  {
+    "id": "210713540",
+    "title": "Seat Leon FR/2.0 TDi 110kw/DPH",
+    "price": "343 900 Kč",
+    "details": "2021  ·  156 000 km  ·  Nafta  ·  Automatická  ·  Hlavní město Praha  ·  CATCHY CARS",
+    "link": "https://www.sauto.cz/osobni/detail/seat/leon/210713540",
+    "image": "https://d19-a.sdn.cz/d_19/c_img_qD_A/kQMlcCt5zmChFvGNNEHGQ1Pq/950c.jpeg?fl=exf|res,360,270,3|jpg,80,,1",
+    "eq": [
+      "carplay",
+      "ambient",
+      "heated"
+    ],
+    "old_price": "348 900 Kč",
+    "found_at": "08.12.2026 07:26",
+    "price_drop_at": "08.12.2026 07:26"
+  },
+  {
+    "id": "208920858",
+    "title": "Mazda 3 2.0i,ČR,AT,LED,ůže",
+    "price": "326 000 Kč",
+    "details": "2019  ·  80 997 km  ·  Benzín  ·  Automatická  ·  Hlavní město Praha  ·  Auto ESA",
+    "link": "https://www.sauto.cz/osobni/detail/mazda/3/208920858",
+    "image": "https://d19-a.sdn.cz/d_19/c_img_qD_A/kQMlcCt5zmCCIyq7tcHKZOJk/b22c.jpeg?fl=exf|res,360,270,3|jpg,80,,1",
+    "eq": [
+      "heated"
+    ],
+    "old_price": "374 000 Kč",
+    "found_at": "08.12.2026 07:26",
+    "price_drop_at": "08.12.2026 07:26"
+  }
+]
