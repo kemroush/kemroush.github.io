@@ -25,5 +25,221 @@
     "old_price": "699 000 Kč",
     "found_at": "08.12.2026 07:26",
     "price_drop_at": "08.12.2026 07:26"
+  },
+  {
+    "id": "211589345",
+    "title": "BMW X3 2.0 D xDrive20d,1.maj,ČR",
+    "price": "750 000 Kč",
+    "details": "2022  ·  93 796 km  ·  Nafta  ·  4×4  ·  Automatická  ·  Hlavní město Praha  ·  Auto ESA",
+    "link": "https://www.sauto.cz/osobni/detail/bmw/x3/211589345",
+    "image": "https://d19-a.sdn.cz/d_19/c_img_qI_A/nZuUdRfNJCsTs1GKIlKUBU/e480.jpeg?fl=exf|res,360,270,3|jpg,80,,1",
+    "eq": [
+      "heated"
+    ],
+    "found_at": "08.12.2026 22:56"
+  },
+  {
+    "id": "211589069",
+    "title": "Mini Cooper SE 184 koní, záruka, DPH",
+    "price": "549 000 Kč",
+    "details": "2023  ·  15 500 km  ·  Elektro  ·  Automatická  ·  Hlavní město Praha  ·  Váš Volant, s.r.o.",
+    "link": "https://www.sauto.cz/osobni/detail/mini/cooper/211589069",
+    "image": "https://d19-a.sdn.cz/d_19/c_img_qI_A/oO2vAwAnTpCstAEDb1IlGMbl/22f1.jpeg?fl=exf|res,360,270,3|jpg,80,,1",
+    "eq": [
+      "carplay",
+      "heated"
+    ],
+    "found_at": "08.12.2026 22:56"
+  },
+  {
+    "id": "188130603",
+    "title": "Mini Countryman 2.0D 110kW JCW PAKET",
+    "price": "399 990 Kč",
+    "details": "2018  ·  92 010 km  ·  Nafta  ·  Automatická  ·  Hlavní město Praha  ·  MIKA AUTO s.r.o.",
+    "link": "https://www.sauto.cz/osobni/detail/mini/countryman/188130603",
+    "image": "https://d19-a.sdn.cz/d_19/c_img_qI_A/nZuUdRfNJCsTs13nIlBAwc/38e4.jpeg?fl=exf|res,360,270,3|jpg,80,,1",
+    "found_at": "08.12.2026 22:56"
+  },
+  {
+    "id": "mns:26520",
+    "title": "Mercedes-Benz CLA 250e kupé AMG",
+    "price": "639 000 Kč",
+    "details": "CLA 250e kupé AMG  ·  2023  ·  98 000 km  ·  Hybridní - benzín  ·  AutoWallis České Budějovice a.s.",
+    "link": "https://www.mercedesnasklade.cz/detail/26520",
+    "image": "https://www.mercedesnasklade.cz/build/images/placeholder_mb.891db290.jpg",
+    "found_at": "08.12.2026 22:56"
+  },
+  {
+    "id": "mns:26519",
+    "title": "Mercedes-Benz Citan 110 CDI/S Tourer PRO ISP",
+    "price": "469 000 Kč",
+    "details": "Citan 110 CDI/S Tourer PRO ISP  ·  2024  ·  59 000 km  ·  Nafta  ·  AutoWallis České Budějovice a.s.",
+    "link": "https://www.mercedesnasklade.cz/detail/26519",
+    "image": "https://www.mercedesnasklade.cz/build/images/placeholder_mb.891db290.jpg",
+    "found_at": "08.12.2026 22:56"
+  },
+  {
+    "id": "mns:26522",
+    "title": "Mercedes-Benz Třída A 180 Progressive automat",
+    "price": "599 000 Kč",
+    "details": "Třída A 180 Progressive automat  ·  2024  ·  22 000 km  ·  Benzín  ·  AutoWallis České Budějovice a.s.",
+    "link": "https://www.mercedesnasklade.cz/detail/26522",
+    "image": "https://www.mercedesnasklade.cz/build/images/placeholder_mb.891db290.jpg",
+    "found_at": "08.12.2026 22:56"
+  },
+  {
+    "id": "mns:26524",
+    "title": "Mercedes-Benz Třída T 180d STYLE automat",
+    "price": "569 000 Kč",
+    "details": "Třída T 180d STYLE automat  ·  2024  ·  28 000 km  ·  Nafta  ·  AutoWallis České Budějovice a.s.",
+    "link": "https://www.mercedesnasklade.cz/detail/26524",
+    "image": "https://www.mercedesnasklade.cz/build/images/placeholder_mb.891db290.jpg",
+    "found_at": "08.12.2026 22:56"
+  },
+  {
+    "id": "211264182",
+    "title": "Mercedes-Benz CLA Mercedes-Benz CLA 200, benzín",
+    "price": "650 000 Kč",
+    "details": "2022  ·  80 500 km  ·  Benzín  ·  Automatická  ·  Hlavní město Praha  ·  Soukromý",
+    "link": "https://www.sauto.cz/osobni/detail/mercedes-benz/cla/211264182",
+    "image": "https://d19-a.sdn.cz/d_19/c_img_qG_A/kcKfrMAkFMsuhsLAIEEP3U/9571.jpeg?fl=exf|res,360,270,3|jpg,80,,1",
+    "eq": [
+      "carplay",
+      "heated"
+    ],
+    "old_price": "699 000 Kč",
+    "found_at": "08.12.2026 22:56",
+    "price_drop_at": "08.12.2026 22:56"
+  },
+  {
+    "id": "211071159",
+    "title": "BMW X3 20d xDrive HUD/TAŽNÉ/DPH",
+    "price": "679 000 Kč",
+    "details": "2021  ·  80 000 km  ·  Nafta  ·  4×4  ·  Automatická  ·  Brno-město  ·  Soukromý",
+    "link": "https://www.sauto.cz/osobni/detail/bmw/x3/211071159",
+    "image": "https://d19-a.sdn.cz/d_19/c_img_qF_A/nOdL4BtPEyC2Er4CIkHuPlSu/e115.jpeg?fl=exf|res,360,270,3|jpg,80,,1",
+    "eq": [
+      "carplay",
+      "heated"
+    ],
+    "old_price": "699 000 Kč",
+    "found_at": "08.12.2026 22:56",
+    "price_drop_at": "08.12.2026 22:56"
+  },
+  {
+    "id": "211244505",
+    "title": "Mercedes-Benz Třídy E 300 de, AVANTGARDE, DPH",
+    "price": "679 999 Kč",
+    "details": "2022  ·  59 850 km  ·  Hybridní  ·  Automatická  ·  Vyškov  ·  WAuto",
+    "link": "https://www.sauto.cz/osobni/detail/mercedes-benz/tridy-e/211244505",
+    "image": "https://d19-a.sdn.cz/d_19/c_img_qG_A/kcKfrMAkFCpZ9wXkzIBcuuT/0cda.jpeg?fl=exf|res,360,270,3|jpg,80,,1",
+    "eq": [
+      "carplay",
+      "ambient",
+      "heated"
+    ],
+    "old_price": "699 999 Kč",
+    "found_at": "08.12.2026 22:56",
+    "price_drop_at": "08.12.2026 22:56"
+  },
+  {
+    "id": "209826339",
+    "title": "Mercedes-Benz Třídy C 200d Touring MATRIX ACC",
+    "price": "630 000 Kč",
+    "details": "2024  ·  49 300 km  ·  Nafta  ·  Automatická  ·  Plzeň-město  ·  SURF AUTO",
+    "link": "https://www.sauto.cz/osobni/detail/mercedes-benz/tridy-c/209826339",
+    "image": "https://d19-a.sdn.cz/d_19/c_img_p7_B/kBfrbpoeNDpoIQDExFpTvj9/61b6.jpeg?fl=exf|res,360,270,3|jpg,80,,1",
+    "eq": [
+      "carplay",
+      "ambient",
+      "heated"
+    ],
+    "old_price": "645 000 Kč",
+    "found_at": "08.12.2026 22:56",
+    "price_drop_at": "08.12.2026 22:56"
+  },
+  {
+    "id": "211198104",
+    "title": "BMW Řada 5 520d",
+    "price": "669 000 Kč",
+    "details": "2022  ·  92 700 km  ·  Nafta  ·  Automatická  ·  Zlín  ·  Renocar Synot, a.s.",
+    "link": "https://www.sauto.cz/osobni/detail/bmw/rada-5/211198104",
+    "image": "https://d19-a.sdn.cz/d_19/c_img_qG_A/kcKfrMAkFDbqUhOMjH7IkuZ/382f.jpeg?fl=exf|res,360,270,3|jpg,80,,1",
+    "eq": [
+      "ambient",
+      "heated"
+    ],
+    "old_price": "689 000 Kč",
+    "found_at": "08.12.2026 22:56",
+    "price_drop_at": "08.12.2026 22:56"
+  },
+  {
+    "id": "211119135",
+    "title": "Mercedes-Benz GLA 2.0 D 220d,1.maj,ČR,AT",
+    "price": "645 000 Kč",
+    "details": "2021  ·  46 981 km  ·  Nafta  ·  Automatická  ·  Hlavní město Praha  ·  Auto ESA",
+    "link": "https://www.sauto.cz/osobni/detail/mercedes-benz/gla/211119135",
+    "image": "https://d19-a.sdn.cz/d_19/c_img_qF_B/k0OqwCKRCO7AF4LHyjLCV/7632.jpeg?fl=exf|res,360,270,3|jpg,80,,1",
+    "eq": [
+      "carplay"
+    ],
+    "old_price": "665 000 Kč",
+    "found_at": "08.12.2026 22:56",
+    "price_drop_at": "08.12.2026 22:56"
+  },
+  {
+    "id": "210870230",
+    "title": "Mercedes-Benz Citan T 160D CDI Tourer",
+    "price": "389 000 Kč",
+    "details": "2023  ·  94 900 km  ·  Nafta  ·  Automatická  ·  Ostrava-město  ·  Autobazar Styl",
+    "link": "https://www.sauto.cz/osobni/detail/mercedes-benz/citan/210870230",
+    "image": "https://d19-a.sdn.cz/d_19/c_img_qE_A/nO573v8MsNRYZhCq6HYotAD/9a17.jpeg?fl=exf|res,360,270,3|jpg,80,,1",
+    "old_price": "395 000 Kč",
+    "found_at": "08.12.2026 22:56",
+    "price_drop_at": "08.12.2026 22:56"
+  },
+  {
+    "id": "bmwojete:286980",
+    "title": "MINI Cooper SE",
+    "price": "569 000 Kč",
+    "details": "2023  ·  20 571 km  ·  Elektřina  ·  CarTec Praha s.r.o.",
+    "link": "https://nabidky.bmw.cz/ojete/hledat/detaily/286980/",
+    "image": "https://nabidky.bmw.cz/ojete/api/v1/ems/bmw-used-cs_CZ/vehicle/704/3badee93bb5066d1f934a160e74bf8ec/286980?2026-11-19T11:47:43+00:00",
+    "old_price": "589 000 Kč",
+    "found_at": "08.12.2026 22:56",
+    "price_drop_at": "08.12.2026 22:56"
+  },
+  {
+    "id": "bmwojete:287313",
+    "title": "MINI Cooper SE",
+    "price": "569 000 Kč",
+    "details": "2023  ·  23 095 km  ·  Elektřina  ·  CarTec Praha s.r.o.",
+    "link": "https://nabidky.bmw.cz/ojete/hledat/detaily/287313/",
+    "image": "https://nabidky.bmw.cz/ojete/api/v1/ems/bmw-used-cs_CZ/vehicle/704/3badee93bb5066d1f934a160e74bf8ec/287313?2026-11-19T11:44:35+00:00",
+    "old_price": "589 000 Kč",
+    "found_at": "08.12.2026 22:56",
+    "price_drop_at": "08.12.2026 22:56"
+  },
+  {
+    "id": "bmwojete:284523",
+    "title": "MINI Cooper SE",
+    "price": "569 000 Kč",
+    "details": "2023  ·  19 333 km  ·  Elektřina  ·  CarTec Praha s.r.o.",
+    "link": "https://nabidky.bmw.cz/ojete/hledat/detaily/284523/",
+    "image": "https://nabidky.bmw.cz/ojete/api/v1/ems/bmw-used-cs_CZ/vehicle/704/3badee93bb5066d1f934a160e74bf8ec/284523?2026-12-08T15:21:26+00:00",
+    "old_price": "589 000 Kč",
+    "found_at": "08.12.2026 22:56",
+    "price_drop_at": "08.12.2026 22:56"
+  },
+  {
+    "id": "bmwojete:283820",
+    "title": "BMW 520d",
+    "price": "669 000 Kč",
+    "details": "2022  ·  92 700 km  ·  Diesel  ·  Renocar Synot, a.s.",
+    "link": "https://nabidky.bmw.cz/ojete/hledat/detaily/283820/",
+    "image": "https://nabidky.bmw.cz/ojete/api/v1/ems/bmw-used-cs_CZ/vehicle/704/3badee93bb5066d1f934a160e74bf8ec/283820?2026-10-01T09:16:56+00:00",
+    "old_price": "699 000 Kč",
+    "found_at": "08.12.2026 22:56",
+    "price_drop_at": "08.12.2026 22:56"
   }
 ]
