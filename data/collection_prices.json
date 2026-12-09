@@ -7,57 +7,57 @@
   "items": {
     "lego_set:40504-1:new": {
       "error": "chybí BrickLink klíče v GitHub secrets",
-      "error_at": "2026-12-08T16:54+01:00",
+      "error_at": "2026-12-09T19:24+01:00",
       "name": "A Minifigure Tribute"
     },
     "lego_set:40547-1:new": {
       "error": "chybí BrickLink klíče v GitHub secrets",
-      "error_at": "2026-12-08T16:54+01:00",
+      "error_at": "2026-12-09T19:24+01:00",
       "name": "Obi-Wan Kenobi & Darth Vader"
     },
     "lego_set:40552-1:new": {
       "error": "chybí BrickLink klíče v GitHub secrets",
-      "error_at": "2026-12-08T16:54+01:00",
+      "error_at": "2026-12-09T19:24+01:00",
       "name": "Buzz Lightyear"
     },
     "lego_set:40616-1:new": {
       "error": "chybí BrickLink klíče v GitHub secrets",
-      "error_at": "2026-12-08T16:54+01:00",
+      "error_at": "2026-12-09T19:24+01:00",
       "name": "Harry Potter & Cho Chang"
     },
     "lego_set:40617-1:new": {
       "error": "chybí BrickLink klíče v GitHub secrets",
-      "error_at": "2026-12-08T16:54+01:00",
+      "error_at": "2026-12-09T19:24+01:00",
       "name": "Draco Malfoy & Cedric Diggory"
     },
     "lego_set:40630-1:new": {
       "error": "chybí BrickLink klíče v GitHub secrets",
-      "error_at": "2026-12-08T16:54+01:00",
+      "error_at": "2026-12-09T19:24+01:00",
       "name": "Frodo & Gollum"
     },
     "lego_set:40631-1:new": {
       "error": "chybí BrickLink klíče v GitHub secrets",
-      "error_at": "2026-12-08T16:54+01:00",
+      "error_at": "2026-12-09T19:24+01:00",
       "name": "Gandalf the Grey & Balrog"
     },
     "lego_set:40632-1:new": {
       "error": "chybí BrickLink klíče v GitHub secrets",
-      "error_at": "2026-12-08T16:54+01:00",
+      "error_at": "2026-12-09T19:24+01:00",
       "name": "Aragorn & Arwen"
     },
     "lego_set:40669-1:new": {
       "error": "chybí BrickLink klíče v GitHub secrets",
-      "error_at": "2026-12-08T16:54+01:00",
+      "error_at": "2026-12-09T19:24+01:00",
       "name": "Iron Man MK5"
     },
     "lego_set:40671-1:new": {
       "error": "chybí BrickLink klíče v GitHub secrets",
-      "error_at": "2026-12-08T16:54+01:00",
+      "error_at": "2026-12-09T19:24+01:00",
       "name": "Potted Groot"
     },
     "lego_set:40751-1:new": {
       "error": "chybí BrickLink klíče v GitHub secrets",
-      "error_at": "2026-12-08T16:54+01:00",
+      "error_at": "2026-12-09T19:24+01:00",
       "name": "Legolas & Gimli"
     },
     "pokemon_sealed:593355:new": {
@@ -65,15 +65,15 @@
         {
           "basis": "TCGplayer – tržní cena (US trh)",
           "currency": "USD",
-          "czk": 2722,
-          "orig": 120.58,
+          "czk": 2719,
+          "orig": 121.04,
           "source": "tcgplayer"
         }
       ],
       "basis": "Cardmarket – cenový trend (EU trh)",
-      "checked": "2026-12-08T16:54+01:00",
+      "checked": "2026-12-09T19:24+01:00",
       "currency": "EUR",
-      "czk": 3339,
+      "czk": 3334,
       "error": null,
       "history": [
         [
@@ -131,6 +131,10 @@
         [
           "2026-12-08",
           3339
+        ],
+        [
+          "2026-12-09",
+          3334
         ]
       ],
       "image": "https://tcgplayer-cdn.tcgplayer.com/product/593355_200w.jpg",
@@ -144,15 +148,15 @@
         {
           "basis": "TCGplayer – tržní cena (US trh)",
           "currency": "USD",
-          "czk": 2243,
-          "orig": 99.36,
+          "czk": 2251,
+          "orig": 100.23,
           "source": "tcgplayer"
         }
       ],
       "basis": "Cardmarket – cenový trend (EU trh)",
-      "checked": "2026-12-08T16:54+01:00",
+      "checked": "2026-12-09T19:24+01:00",
       "currency": "EUR",
-      "czk": 1662,
+      "czk": 1659,
       "error": null,
       "history": [
         [
@@ -210,6 +214,10 @@
         [
           "2026-12-08",
           1662
+        ],
+        [
+          "2026-12-09",
+          1659
         ]
       ],
       "image": "https://tcgplayer-cdn.tcgplayer.com/product/593356_200w.jpg",
@@ -223,15 +231,15 @@
         {
           "basis": "TCGplayer – tržní cena (US trh)",
           "currency": "USD",
-          "czk": 818,
-          "orig": 36.24,
+          "czk": 808,
+          "orig": 35.99,
           "source": "tcgplayer"
         }
       ],
       "basis": "Cardmarket – cenový trend (EU trh)",
-      "checked": "2026-12-08T16:54+01:00",
+      "checked": "2026-12-09T19:24+01:00",
       "currency": "EUR",
-      "czk": 935,
+      "czk": 934,
       "error": null,
       "history": [
         [
@@ -289,6 +297,10 @@
         [
           "2026-12-08",
           935
+        ],
+        [
+          "2026-12-09",
+          934
         ]
       ],
       "image": "https://tcgplayer-cdn.tcgplayer.com/product/593359_200w.jpg",
@@ -299,37 +311,37 @@
     }
   },
   "rates": {
-    "AUD": 14.849,
-    "BRL": 3.918,
-    "CAD": 15.83,
-    "CHF": 26.395,
-    "CNY": 3.383,
-    "DKK": 3.276,
-    "EUR": 24.485,
-    "GBP": 29.326,
-    "HKD": 2.883,
+    "AUD": 14.81,
+    "BRL": 3.948,
+    "CAD": 15.777,
+    "CHF": 26.281,
+    "CNY": 3.365,
+    "DKK": 3.271,
+    "EUR": 24.45,
+    "GBP": 29.31,
+    "HKD": 2.869,
     "HUF": 0.0664,
     "IDR": 0.0012,
-    "ILS": 6.91,
-    "INR": 0.244,
+    "ILS": 6.856,
+    "INR": 0.2428,
     "ISK": 0.1787,
-    "JPY": 0.1406,
-    "KRW": 0.0171,
+    "JPY": 0.1394,
+    "KRW": 0.017,
     "MXN": 1.135,
-    "MYR": 5.45,
-    "NOK": 2.288,
-    "NZD": 12.201,
-    "PHP": 0.3517,
-    "PLN": 5.505,
-    "RON": 4.576,
-    "SEK": 2.18,
-    "SGD": 17.454,
-    "THB": 0.6668,
-    "TRY": 0.4424,
-    "USD": 22.577,
-    "XDR": 30.216,
-    "ZAR": 1.296,
-    "date": "08.12.2026"
+    "MYR": 5.434,
+    "NOK": 2.283,
+    "NZD": 12.199,
+    "PHP": 0.3501,
+    "PLN": 5.496,
+    "RON": 4.57,
+    "SEK": 2.175,
+    "SGD": 17.379,
+    "THB": 0.6628,
+    "TRY": 0.4398,
+    "USD": 22.46,
+    "XDR": 30.025,
+    "ZAR": 1.292,
+    "date": "09.12.2026"
   },
   "tcg_groups": {
     "593355": [
@@ -345,5 +357,5 @@
       23821
     ]
   },
-  "updated": "2026-12-08T16:54+01:00"
+  "updated": "2026-12-09T19:24+01:00"
 }
