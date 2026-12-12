@@ -1,0 +1,57 @@
+[
+  {
+    "id": "211606208",
+    "title": "Mercedes-Benz EQA 250*AMG*TOP-VÝBAVA*ZÁVĚS*1M*CZ",
+    "price": "699 000 Kč",
+    "details": "2022  ·  75 000 km  ·  Elektro  ·  Automatická  ·  Praha-západ  ·  Pavel Fejkl",
+    "link": "https://www.sauto.cz/osobni/detail/mercedes-benz/eqa/211606208",
+    "image": "https://d19-a.sdn.cz/d_19/c_img_qI_A/oO2vAwAnTpCpx1yO4SInQPi1/9043.jpeg?fl=exf|res,360,270,3|jpg,80,,1",
+    "eq": [
+      "ambient",
+      "heated"
+    ],
+    "found_at": "12.12.2026 23:04"
+  },
+  {
+    "id": "211062846",
+    "title": "Mini Countryman COOPER 1.5 SE ALL4-1.maj-ČR",
+    "price": "419 977 Kč",
+    "details": "2019  ·  100 000 km  ·  Hybridní  ·  4×4  ·  Automatická  ·  Jindřichův Hradec  ·  ROSOCAR",
+    "link": "https://www.sauto.cz/osobni/detail/mini/countryman/211062846",
+    "image": "https://d19-a.sdn.cz/d_19/c_img_qF_A/nOdL4BtPEyD4lWfqGHtXFX1/8a6c.jpeg?fl=exf|res,360,270,3|jpg,80,,1",
+    "eq": [
+      "carplay",
+      "ambient",
+      "heated"
+    ],
+    "old_price": "419 997 Kč",
+    "found_at": "12.12.2026 23:04",
+    "price_drop_at": "12.12.2026 23:04"
+  },
+  {
+    "id": "211518048",
+    "title": "BMW i3 120 Ah (42,2 kWh) | SoH 96%",
+    "price": "499 900 Kč",
+    "details": "2022  ·  74 950 km  ·  Elektro  ·  Automatická  ·  Jihlava  ·  Soukromý",
+    "link": "https://www.sauto.cz/osobni/detail/bmw/i3/211518048",
+    "image": "https://d19-a.sdn.cz/d_19/c_img_qH_C/kPXU1fy4LrDPHZ1MyPIdyWpi/49e7.jpeg?fl=exf|res,360,270,3|jpg,80,,1",
+    "old_price": "509 900 Kč",
+    "found_at": "12.12.2026 23:04",
+    "price_drop_at": "12.12.2026 23:04"
+  },
+  {
+    "id": "211164072",
+    "title": "Mercedes-Benz GLA 2,0 2.0d AT,Full Led,Nav,Výhře",
+    "price": "599 999 Kč",
+    "details": "2022  ·  59 618 km  ·  Nafta  ·  Automatická  ·  České Budějovice  ·  AUTOBAZAR ML AUTO",
+    "link": "https://www.sauto.cz/osobni/detail/mercedes-benz/gla/211164072",
+    "image": "https://d19-a.sdn.cz/d_19/c_img_qF_B/nOdL4BtPEyBHthwBPaH3IsjT/7f0a.jpeg?fl=exf|res,360,270,3|jpg,80,,1",
+    "eq": [
+      "carplay",
+      "heated"
+    ],
+    "old_price": "617 999 Kč",
+    "found_at": "12.12.2026 23:04",
+    "price_drop_at": "12.12.2026 23:04"
+  }
+]
