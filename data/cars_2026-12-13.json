@@ -1,0 +1,90 @@
+[
+  {
+    "id": "211607813",
+    "title": "BMW X1 BMW X1 U11 xDrive20d, 2023",
+    "price": "680 000 Kč",
+    "details": "2023  ·  59 192 km  ·  Nafta  ·  4×4  ·  Automatická  ·  Hlavní město Praha  ·  Soukromý",
+    "link": "https://www.sauto.cz/osobni/detail/bmw/x1/211607813",
+    "image": "https://d19-a.sdn.cz/d_19/c_img_qI_A/kPWfy1wi0LDjyILOcTInxcOi/dc04.jpeg?fl=exf|res,360,270,3|jpg,80,,1",
+    "eq": [
+      "carplay",
+      "ambient"
+    ],
+    "found_at": "13.12.2026 22:27"
+  },
+  {
+    "id": "209981250",
+    "title": "BMW X3 xDrive30e, nez. Topeni, tazne",
+    "price": "749 999 Kč",
+    "details": "2021  ·  62 000 km  ·  Hybridní  ·  4×4  ·  Automatická  ·  Liberec  ·  Soukromý",
+    "link": "https://www.sauto.cz/osobni/detail/bmw/x3/209981250",
+    "image": "https://d19-a.sdn.cz/d_19/c_img_p8_C/nPVpfd5QLLksKHIPCF5Yaxr/e4f9.jpeg?fl=exf|res,360,270,3|jpg,80,,1",
+    "eq": [
+      "carplay",
+      "ambient",
+      "heated"
+    ],
+    "found_at": "13.12.2026 22:27"
+  },
+  {
+    "id": "211403349",
+    "title": "Mini Countryman Untamed Edition, NÁJEZD, Stav",
+    "price": "549 999 Kč",
+    "details": "2022  ·  48 820 km  ·  Benzín  ·  Automatická  ·  Hlavní město Praha  ·  Soukromý",
+    "link": "https://www.sauto.cz/osobni/detail/mini/countryman/211403349",
+    "image": "https://d19-a.sdn.cz/d_19/c_img_qH_A/kb4JgeTdkC4TclECasIR3Ft5/0ec8.jpeg?fl=exf|res,360,270,3|jpg,80,,1",
+    "eq": [
+      "carplay",
+      "ambient",
+      "heated"
+    ],
+    "old_price": "603 000 Kč",
+    "found_at": "13.12.2026 22:27",
+    "price_drop_at": "13.12.2026 22:27"
+  },
+  {
+    "id": "211410939",
+    "title": "BMW X3 2,0 D XDrive M-paket",
+    "price": "709 999 Kč",
+    "details": "2022  ·  91 500 km  ·  Nafta  ·  4×4  ·  Automatická  ·  České Budějovice  ·  AUTOCENTRUM DAN a SYN",
+    "link": "https://www.sauto.cz/osobni/detail/bmw/x3/211410939",
+    "image": "https://d19-a.sdn.cz/d_19/c_img_qH_B/nQO0xPd86TBjrrQX23IWXTSQ/4e6d.jpeg?fl=exf|res,360,270,3|jpg,80,,1",
+    "eq": [
+      "ambient",
+      "heated"
+    ],
+    "old_price": "719 000 Kč",
+    "found_at": "13.12.2026 22:27",
+    "price_drop_at": "13.12.2026 22:27"
+  },
+  {
+    "id": "211523388",
+    "title": "Mercedes-Benz GLB 250 4M AMG NezTop Pano Burm",
+    "price": "659 000 Kč",
+    "details": "2020  ·  65 000 km  ·  Benzín  ·  4×4  ·  Automatická  ·  Plzeň-město  ·  SURF AUTO",
+    "link": "https://www.sauto.cz/osobni/detail/mercedes-benz/glb/211523388",
+    "image": "https://d19-a.sdn.cz/d_19/c_img_qH_C/nPx0D3Tir8BboYFm7tIeBI4g/f826.jpeg?fl=exf|res,360,270,3|jpg,80,,1",
+    "eq": [
+      "carplay",
+      "ambient",
+      "heated"
+    ],
+    "old_price": "679 000 Kč",
+    "found_at": "13.12.2026 22:27",
+    "price_drop_at": "13.12.2026 22:27"
+  },
+  {
+    "id": "211385298",
+    "title": "BMW i3 120Ah,125 kW, 2022, DPH",
+    "price": "544 500 Kč",
+    "details": "2022  ·  54 000 km  ·  Elektro  ·  Automatická  ·  Hlavní město Praha  ·  CARIO & EV MARKETPLACE",
+    "link": "https://www.sauto.cz/osobni/detail/bmw/i3/211385298",
+    "image": "https://d19-a.sdn.cz/d_19/c_img_qH_A/kb4JgeTdkBQkMFEusPIQetl3/08bf.jpeg?fl=exf|res,360,270,3|jpg,80,,1",
+    "eq": [
+      "heated"
+    ],
+    "old_price": "574 750 Kč",
+    "found_at": "13.12.2026 22:27",
+    "price_drop_at": "13.12.2026 22:27"
+  }
+]
