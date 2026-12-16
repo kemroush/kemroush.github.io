@@ -1,0 +1,45 @@
+[
+  {
+    "id": "211622522",
+    "title": "Fiat Ducato 2.2 JTD L1H1 Pěkný",
+    "price": "119 900 Kč",
+    "details": "2011  ·  199 595 km  ·  Nafta  ·  Manuální  ·  Most  ·  Soukromý",
+    "link": "https://www.sauto.cz/uzitkova/detail/fiat/ducato/211622522",
+    "image": "https://d19-a.sdn.cz/d_19/c_img_qI_B/kOeH76ZzJoDzGg2Gp6IpqWuk/28b4.jpeg?fl=exf|res,360,270,3|jpg,80,,1",
+    "eq": [
+      "carplay"
+    ],
+    "found_at": "16.12.2026 18:09"
+  },
+  {
+    "id": "210608129",
+    "title": "Ford Transit 2,2 TDCi  L2H2 KLIMA",
+    "price": "107 690 Kč",
+    "details": "2012  ·  219 000 km  ·  Nafta  ·  Manuální  ·  Hlavní město Praha  ·  AP-AUTO PRAHA, s.r.o.",
+    "link": "https://www.sauto.cz/uzitkova/detail/ford/transit/210608129",
+    "image": "https://d19-a.sdn.cz/d_19/c_img_qC_B/nO2CysqjGrB9kIMPVAG56Wdq/7947.jpeg?fl=exf|res,360,270,3|jpg,80,,1",
+    "found_at": "16.12.2026 18:09"
+  },
+  {
+    "id": "211606409",
+    "title": "Citroën Jumper 2.2 HDI 96KW",
+    "price": "109 999 Kč",
+    "details": "2014  ·  275 000 km  ·  Nafta  ·  Manuální  ·  Rychnov nad Kněžnou  ·  Autobazar Čestice",
+    "link": "https://www.sauto.cz/uzitkova/detail/citroen/jumper/211606409",
+    "image": "https://d19-a.sdn.cz/d_19/c_img_qI_B/nOyKxaW35pDajimFUoIpjRSs/e66f.jpeg?fl=exf|res,360,270,3|jpg,80,,1",
+    "old_price": "119 999 Kč",
+    "found_at": "16.12.2026 18:09",
+    "price_drop_at": "16.12.2026 18:09"
+  },
+  {
+    "id": "211026510",
+    "title": "Volkswagen Transporter 2.0TDI 103KW manuál 6q",
+    "price": "119 900 Kč",
+    "details": "2011  ·  211 280 km  ·  Nafta  ·  Manuální  ·  Plzeň-město  ·  Ivan Cars",
+    "link": "https://www.sauto.cz/uzitkova/detail/volkswagen/transporter/211026510",
+    "image": "https://d19-a.sdn.cz/d_19/c_img_qF_B/nOdL4BtPEyCly89BKQH2QutK/fb8c.jpeg?fl=exf|res,360,270,3|jpg,80,,1",
+    "old_price": "129 900 Kč",
+    "found_at": "16.12.2026 18:09",
+    "price_drop_at": "16.12.2026 18:09"
+  }
+]
