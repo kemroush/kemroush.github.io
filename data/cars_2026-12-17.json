@@ -166,5 +166,132 @@
     "old_price": "739 000 Kč",
     "found_at": "17.12.2026 13:57",
     "price_drop_at": "17.12.2026 13:57"
+  },
+  {
+    "id": "211630979",
+    "title": "BMW X1 sDrive18i",
+    "price": "699 999 Kč",
+    "details": "2022  ·  41 724 km  ·  Benzín  ·  Automatická  ·  Hlavní město Praha  ·  BMW | MINI invelt Praha - ojeté vozy",
+    "link": "https://www.sauto.cz/osobni/detail/bmw/x1/211630979",
+    "image": "https://d19-a.sdn.cz/d_19/c_img_qI_B/oO2AMzH38tBvY1DJtTIqW5CB/6929.jpeg?fl=exf|res,360,270,3|jpg,80,,1",
+    "eq": [
+      "heated"
+    ],
+    "found_at": "17.12.2026 20:43"
+  },
+  {
+    "id": "211630466",
+    "title": "Mercedes-Benz Třídy A 180d",
+    "price": "423 500 Kč",
+    "details": "2020  ·  91 000 km  ·  Nafta  ·  Automatická  ·  Hlavní město Praha  ·  Soukromý",
+    "link": "https://www.sauto.cz/osobni/detail/mercedes-benz/tridy-a/211630466",
+    "image": "https://d19-a.sdn.cz/d_19/c_img_qI_B/nOyKxaW35pB0EiKJzaIqUlsH/2ad0.jpeg?fl=exf|res,360,270,3|jpg,80,,1",
+    "eq": [
+      "heated"
+    ],
+    "found_at": "17.12.2026 20:43"
+  },
+  {
+    "id": "211629449",
+    "title": "Mercedes-Benz Třídy A 35 AMG 225kW 4MATIC",
+    "price": "679 990 Kč",
+    "details": "2021  ·  81 970 km  ·  Benzín  ·  4×4  ·  Automatická  ·  Hlavní město Praha  ·  MIKA AUTO s.r.o.",
+    "link": "https://www.sauto.cz/osobni/detail/mercedes-benz/tridy-a/211629449",
+    "image": "https://d19-a.sdn.cz/d_19/c_img_qI_B/nOyKxaW35pCiQhHKKgIqRFV1/4a32.jpeg?fl=exf|res,360,270,3|jpg,80,,1",
+    "eq": [
+      "carplay",
+      "ambient",
+      "heated"
+    ],
+    "found_at": "17.12.2026 20:43"
+  },
+  {
+    "id": "211623629",
+    "title": "Mercedes-Benz CLA Shooting Brake CLA 200 Shootin",
+    "price": "728 541 Kč",
+    "details": "2025  ·  38 528 km  ·  Benzín  ·  Automatická  ·  Hlavní město Praha  ·  SAGA PRAHA s.r.o.",
+    "link": "https://www.sauto.cz/osobni/detail/mercedes-benz/cla/211623629",
+    "image": "https://d19-a.sdn.cz/d_19/c_img_qI_B/kOeH76ZzJoCLGiXE4QIptBDt/b15c.jpeg?fl=exf|res,360,270,3|jpg,80,,1",
+    "eq": [
+      "carplay",
+      "heated"
+    ],
+    "found_at": "17.12.2026 20:43"
+  },
+  {
+    "id": "211611884",
+    "title": "Mercedes-Benz GLB 200d",
+    "price": "736 890 Kč",
+    "details": "2024  ·  24 740 km  ·  Nafta  ·  Automatická  ·  Hlavní město Praha  ·  Daimler Truck Česká republika",
+    "link": "https://www.sauto.cz/osobni/detail/mercedes-benz/glb/211611884",
+    "image": "https://d19-a.sdn.cz/d_19/c_img_qI_A/oO2vAwAnTpvQvbUdFIofTuK/77f4.jpeg?fl=exf|res,360,270,3|jpg,80,,1",
+    "eq": [
+      "carplay",
+      "ambient",
+      "heated"
+    ],
+    "old_price": "748 990 Kč",
+    "found_at": "17.12.2026 20:43",
+    "price_drop_at": "17.12.2026 20:43"
+  },
+  {
+    "id": "210711164",
+    "title": "BMW Řada 5 2,0 530e xDrive A8 Luxury Line",
+    "price": "665 000 Kč",
+    "details": "2022  ·  65 890 km  ·  Hybridní  ·  4×4  ·  Automatická  ·  Hlavní město Praha  ·  CARS & CARE Business Lease",
+    "link": "https://www.sauto.cz/osobni/detail/bmw/rada-5/210711164",
+    "image": "https://d19-a.sdn.cz/d_19/c_img_qD_A/nO2CysqjGrC2szhX6VHI1R5h/bf10.jpeg?fl=exf|res,360,270,3|jpg,80,,1",
+    "eq": [
+      "carplay",
+      "ambient",
+      "heated"
+    ],
+    "old_price": "685 000 Kč",
+    "found_at": "17.12.2026 20:43",
+    "price_drop_at": "17.12.2026 20:43"
+  },
+  {
+    "id": "211390812",
+    "title": "Mini Cooper 1,5 AT7 AutoAC+PDC",
+    "price": "455 000 Kč",
+    "details": "2023  ·  80 656 km  ·  Benzín  ·  Automatická  ·  Hlavní město Praha  ·  CARS & CARE Business Lease",
+    "link": "https://www.sauto.cz/osobni/detail/mini/cooper/211390812",
+    "image": "https://d19-a.sdn.cz/d_19/c_img_qH_A/kb4JgeTdk3RI9DZqYIRrrdq/b837.jpeg?fl=exf|res,360,270,3|jpg,80,,1",
+    "eq": [
+      "carplay",
+      "ambient"
+    ],
+    "old_price": "470 000 Kč",
+    "found_at": "17.12.2026 20:43",
+    "price_drop_at": "17.12.2026 20:43"
+  },
+  {
+    "id": "211335234",
+    "title": "Mercedes-Benz GLC 2,0 220d 4MATIC AT ČR",
+    "price": "629 000 Kč",
+    "details": "2021  ·  93 043 km  ·  Nafta  ·  4×4  ·  Automatická  ·  Hlavní město Praha  ·  DAJBYCH – Land Rover Praha",
+    "link": "https://www.sauto.cz/osobni/detail/mercedes-benz/glc/211335234",
+    "image": "https://d19-a.sdn.cz/d_19/c_img_qG_B/kPyfG4fPEeCdpo1cUHIKHrlr/34a2.jpeg?fl=exf|res,360,270,3|jpg,80,,1",
+    "eq": [
+      "heated"
+    ],
+    "old_price": "649 000 Kč",
+    "found_at": "17.12.2026 20:43",
+    "price_drop_at": "17.12.2026 20:43"
+  },
+  {
+    "id": "211028736",
+    "title": "Mercedes-Benz CLA 200d shooting brake",
+    "price": "649 000 Kč",
+    "details": "2024  ·  42 655 km  ·  Nafta  ·  Automatická  ·  Hlavní město Praha  ·  Daimler Truck Česká republika",
+    "link": "https://www.sauto.cz/osobni/detail/mercedes-benz/cla/211028736",
+    "image": "https://d19-a.sdn.cz/d_19/c_img_qF_A/kPVqmweP7JBdV1WW5HprA4G/82d1.jpeg?fl=exf|res,360,270,3|jpg,80,,1",
+    "eq": [
+      "carplay",
+      "heated"
+    ],
+    "old_price": "676 390 Kč",
+    "found_at": "17.12.2026 20:43",
+    "price_drop_at": "17.12.2026 20:43"
   }
 ]

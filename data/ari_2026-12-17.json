@@ -214,5 +214,175 @@
     "old_price": "260 000 Kč",
     "found_at": "17.12.2026 13:57",
     "price_drop_at": "17.12.2026 13:57"
+  },
+  {
+    "id": "211630847",
+    "title": "Seat Leon FR/2.0 TDi 110 kW/DSG",
+    "price": "327 900 Kč",
+    "details": "2021  ·  162 000 km  ·  Nafta  ·  Automatická  ·  Hlavní město Praha  ·  CATCHY CARS",
+    "link": "https://www.sauto.cz/osobni/detail/seat/leon/211630847",
+    "image": "https://d19-a.sdn.cz/d_19/c_img_qI_B/kOeH76ZzJoCei4fLBeIqVtGD/3d24.jpeg?fl=exf|res,360,270,3|jpg,80,,1",
+    "eq": [
+      "carplay",
+      "ambient",
+      "heated"
+    ],
+    "found_at": "17.12.2026 20:43"
+  },
+  {
+    "id": "211629437",
+    "title": "Seat Leon 2,0TDI, ST,FR,AT7,CZ,1maj, DPH",
+    "price": "349 000 Kč",
+    "details": "2022  ·  116 000 km  ·  Nafta  ·  Automatická  ·  Jihlava  ·  Lukáš Vázler",
+    "link": "https://www.sauto.cz/osobni/detail/seat/leon/211629437",
+    "image": "https://d19-a.sdn.cz/d_19/c_img_qI_B/kOeH76ZzJoCNDb2G83IqRS5M/288e.jpeg?fl=exf|res,360,270,3|jpg,80,,1",
+    "eq": [
+      "carplay",
+      "heated"
+    ],
+    "found_at": "17.12.2026 20:43"
+  },
+  {
+    "id": "211629314",
+    "title": "Volkswagen Golf 1,5 TSi 96kW DSG",
+    "price": "248 000 Kč",
+    "details": "2018  ·  108 000 km  ·  Benzín  ·  Automatická  ·  Liberec  ·  JoLaCar Liberec, s.r.o.",
+    "link": "https://www.sauto.cz/osobni/detail/volkswagen/golf/211629314",
+    "image": "https://d19-a.sdn.cz/d_19/c_img_qI_B/oO2AMzH38tJY82JOSIqQwEK/8cd2.jpeg?fl=exf|res,360,270,3|jpg,80,,1",
+    "eq": [
+      "carplay",
+      "heated"
+    ],
+    "found_at": "17.12.2026 20:43"
+  },
+  {
+    "id": "211628948",
+    "title": "Volkswagen Golf 1,6  TDI",
+    "price": "319 000 Kč",
+    "details": "2018  ·  57 900 km  ·  Nafta  ·  Automatická  ·  Liberec  ·  Auto MN",
+    "link": "https://www.sauto.cz/osobni/detail/volkswagen/golf/211628948",
+    "image": "https://d19-a.sdn.cz/d_19/c_img_qI_B/nOyKxaW35pB0EiKJhdIqPjE8/4862.jpeg?fl=exf|res,360,270,3|jpg,80,,1",
+    "eq": [
+      "carplay",
+      "heated"
+    ],
+    "found_at": "17.12.2026 20:43"
+  },
+  {
+    "id": "210550838",
+    "title": "Volkswagen Golf VAR 1,5 eTSI DSG 110kW/TAŽNÉ Z",
+    "price": "399 900 Kč",
+    "details": "2023  ·  93 048 km  ·  Benzín  ·  Automatická  ·  Hlavní město Praha  ·  AUTO JAROV",
+    "link": "https://www.sauto.cz/osobni/detail/volkswagen/golf/210550838",
+    "image": "https://d19-a.sdn.cz/d_19/c_img_qC_A/kQMlcCt5zmEA35RDcpGznees/7c3e.jpeg?fl=exf|res,360,270,3|jpg,80,,1",
+    "eq": [
+      "carplay",
+      "ambient",
+      "heated"
+    ],
+    "found_at": "17.12.2026 20:43"
+  },
+  {
+    "id": "211125192",
+    "title": "Volkswagen Golf Volkswagen  GOLF 8",
+    "price": "309 000 Kč",
+    "details": "2021  ·  159 000 km  ·  Nafta  ·  Automatická  ·  Domažlice  ·  Soukromý",
+    "link": "https://www.sauto.cz/osobni/detail/volkswagen/golf/211125192",
+    "image": "https://d19-a.sdn.cz/d_19/c_img_qF_B/nOdL4BtPEyBFnmYVnHzHyeg/de23.jpeg?fl=exf|res,360,270,3|jpg,80,,1",
+    "eq": [
+      "carplay",
+      "ambient",
+      "heated"
+    ],
+    "old_price": "329 000 Kč",
+    "found_at": "17.12.2026 20:43",
+    "price_drop_at": "17.12.2026 20:43"
+  },
+  {
+    "id": "211518885",
+    "title": "Volkswagen Golf VARIANT 1.5 TSi DSG HIGHLINE",
+    "price": "299 000 Kč",
+    "details": "2019  ·  140 772 km  ·  Benzín  ·  Automatická  ·  Děčín  ·  Auto City DC, s.r.o.",
+    "link": "https://www.sauto.cz/osobni/detail/volkswagen/golf/211518885",
+    "image": "https://d19-a.sdn.cz/d_19/c_img_qH_C/kPXU1fy4LrDPHZ1OWdId0xCb/fe3e.jpeg?fl=exf|res,360,270,3|jpg,80,,1",
+    "eq": [
+      "carplay",
+      "heated"
+    ],
+    "old_price": "319 000 Kč",
+    "found_at": "17.12.2026 20:43",
+    "price_drop_at": "17.12.2026 20:43"
+  },
+  {
+    "id": "208769886",
+    "title": "Mercedes-Benz CLA 2,1 CDI 200 4Matic AMG",
+    "price": "319 999 Kč",
+    "details": "2017  ·  215 400 km  ·  Nafta  ·  4×4  ·  Automatická  ·  České Budějovice  ·  AUTOCENTRUM DAN a SYN",
+    "link": "https://www.sauto.cz/osobni/detail/mercedes-benz/cla/208769886",
+    "image": "https://d19-a.sdn.cz/d_19/c_img_ob_B/nPTQKDwGerDZzxhBBaD2Dxl9/3a52.jpeg?fl=exf|res,360,270,3|jpg,80,,1",
+    "eq": [
+      "carplay"
+    ],
+    "old_price": "329 999 Kč",
+    "found_at": "17.12.2026 20:43",
+    "price_drop_at": "17.12.2026 20:43"
+  },
+  {
+    "id": "211350876",
+    "title": "Škoda Scala 1,5 TSI DSG Style Bi-LED",
+    "price": "329 000 Kč",
+    "details": "2024  ·  141 677 km  ·  Benzín  ·  Automatická  ·  Hlavní město Praha  ·  CARS & CARE Business Lease",
+    "link": "https://www.sauto.cz/osobni/detail/skoda/scala/211350876",
+    "image": "https://d19-a.sdn.cz/d_19/c_img_qH_A/kb4JgeTdkB87eWDL9wIQiepw/c8b0.jpeg?fl=exf|res,360,270,3|jpg,80,,1",
+    "eq": [
+      "carplay",
+      "ambient",
+      "heated"
+    ],
+    "old_price": "339 000 Kč",
+    "found_at": "17.12.2026 20:43",
+    "price_drop_at": "17.12.2026 20:43"
+  },
+  {
+    "id": "211063725",
+    "title": "Mercedes-Benz Třídy A 2,1 AMG AUTOMAT LED KAMERA ČR",
+    "price": "358 000 Kč",
+    "details": "2018  ·  121 981 km  ·  Nafta  ·  Automatická  ·  Olomouc  ·  AUTO A1",
+    "link": "https://www.sauto.cz/osobni/detail/mercedes-benz/tridy-a/211063725",
+    "image": "https://d19-a.sdn.cz/d_19/c_img_qF_A/k0OqwCKRDbeZQDSeHtmYtM/7541.jpeg?fl=exf|res,360,270,3|jpg,80,,1",
+    "eq": [
+      "heated"
+    ],
+    "old_price": "375 000 Kč",
+    "found_at": "17.12.2026 20:43",
+    "price_drop_at": "17.12.2026 20:43"
+  },
+  {
+    "id": "210811901",
+    "title": "Volkswagen Golf 1,6 DSG DPH HIGHLINE 2XKOLA ČR",
+    "price": "218 000 Kč",
+    "details": "2016  ·  170 304 km  ·  Nafta  ·  Automatická  ·  Olomouc  ·  AUTO A1",
+    "link": "https://www.sauto.cz/osobni/detail/volkswagen/golf/210811901",
+    "image": "https://d19-a.sdn.cz/d_19/c_img_qD_B/kQMlcCt5zmwiaBBtYFHRqUml/3168.jpeg?fl=exf|res,360,270,3|jpg,80,,1",
+    "eq": [
+      "heated"
+    ],
+    "old_price": "235 000 Kč",
+    "found_at": "17.12.2026 20:43",
+    "price_drop_at": "17.12.2026 20:43"
+  },
+  {
+    "id": "210492986",
+    "title": "Toyota C-HR 1.2iT, ČR-1m, Executive, 4x4",
+    "price": "379 900 Kč",
+    "details": "2017  ·  96 366 km  ·  Benzín  ·  4×4  ·  Automatická  ·  Příbram  ·  Toyota Dolák Příbram",
+    "link": "https://www.sauto.cz/osobni/detail/toyota/c-hr/210492986",
+    "image": "https://d19-a.sdn.cz/d_19/c_img_qB_B/kQMlcCt5zmC5zFHXXGuV4gb/8600.jpeg?fl=exf|res,360,270,3|jpg,80,,1",
+    "eq": [
+      "heated"
+    ],
+    "old_price": "389 900 Kč",
+    "found_at": "17.12.2026 20:43",
+    "price_drop_at": "17.12.2026 20:43"
   }
 ]

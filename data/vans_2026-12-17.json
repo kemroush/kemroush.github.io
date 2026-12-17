@@ -27,5 +27,25 @@
     "old_price": "149 900 Kč",
     "found_at": "17.12.2026 13:57",
     "price_drop_at": "17.12.2026 13:57"
+  },
+  {
+    "id": "211629542",
+    "title": "Volkswagen Transporter 1.9 TDI",
+    "price": "119 999 Kč",
+    "details": "2009  ·  283 000 km  ·  Nafta  ·  Manuální  ·  Pelhřimov  ·  AUTOBAZAR SVATÝ JAN",
+    "link": "https://www.sauto.cz/uzitkova/detail/volkswagen/transporter/211629542",
+    "image": "https://d19-a.sdn.cz/d_19/c_img_qI_B/kOeH76ZzJoCLGiXIAFIqRfOJ/897d.jpeg?fl=exf|res,360,270,3|jpg,80,,1",
+    "found_at": "17.12.2026 20:43"
+  },
+  {
+    "id": "211583801",
+    "title": "Fiat Ducato",
+    "price": "89 999 Kč",
+    "details": "2011  ·  270 000 km  ·  Nafta  ·  Manuální  ·  Hlavní město Praha  ·  Soukromý",
+    "link": "https://www.sauto.cz/uzitkova/detail/fiat/ducato/211583801",
+    "image": "https://d19-a.sdn.cz/d_19/c_img_qI_A/n10alaFkP4pDR3XIkkdy4/efeb.jpeg?fl=exf|res,360,270,3|jpg,80,,1",
+    "old_price": "95 000 Kč",
+    "found_at": "17.12.2026 20:43",
+    "price_drop_at": "17.12.2026 20:43"
   }
 ]
