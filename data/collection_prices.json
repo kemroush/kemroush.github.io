@@ -7,57 +7,57 @@
   "items": {
     "lego_set:40504-1:new": {
       "error": "chybí BrickLink klíče v GitHub secrets",
-      "error_at": "2026-12-16T16:37+01:00",
+      "error_at": "2026-12-17T12:14+01:00",
       "name": "A Minifigure Tribute"
     },
     "lego_set:40547-1:new": {
       "error": "chybí BrickLink klíče v GitHub secrets",
-      "error_at": "2026-12-16T16:37+01:00",
+      "error_at": "2026-12-17T12:14+01:00",
       "name": "Obi-Wan Kenobi & Darth Vader"
     },
     "lego_set:40552-1:new": {
       "error": "chybí BrickLink klíče v GitHub secrets",
-      "error_at": "2026-12-16T16:37+01:00",
+      "error_at": "2026-12-17T12:14+01:00",
       "name": "Buzz Lightyear"
     },
     "lego_set:40616-1:new": {
       "error": "chybí BrickLink klíče v GitHub secrets",
-      "error_at": "2026-12-16T16:37+01:00",
+      "error_at": "2026-12-17T12:14+01:00",
       "name": "Harry Potter & Cho Chang"
     },
     "lego_set:40617-1:new": {
       "error": "chybí BrickLink klíče v GitHub secrets",
-      "error_at": "2026-12-16T16:37+01:00",
+      "error_at": "2026-12-17T12:14+01:00",
       "name": "Draco Malfoy & Cedric Diggory"
     },
     "lego_set:40630-1:new": {
       "error": "chybí BrickLink klíče v GitHub secrets",
-      "error_at": "2026-12-16T16:37+01:00",
+      "error_at": "2026-12-17T12:14+01:00",
       "name": "Frodo & Gollum"
     },
     "lego_set:40631-1:new": {
       "error": "chybí BrickLink klíče v GitHub secrets",
-      "error_at": "2026-12-16T16:37+01:00",
+      "error_at": "2026-12-17T12:14+01:00",
       "name": "Gandalf the Grey & Balrog"
     },
     "lego_set:40632-1:new": {
       "error": "chybí BrickLink klíče v GitHub secrets",
-      "error_at": "2026-12-16T16:37+01:00",
+      "error_at": "2026-12-17T12:14+01:00",
       "name": "Aragorn & Arwen"
     },
     "lego_set:40669-1:new": {
       "error": "chybí BrickLink klíče v GitHub secrets",
-      "error_at": "2026-12-16T16:37+01:00",
+      "error_at": "2026-12-17T12:14+01:00",
       "name": "Iron Man MK5"
     },
     "lego_set:40671-1:new": {
       "error": "chybí BrickLink klíče v GitHub secrets",
-      "error_at": "2026-12-16T16:37+01:00",
+      "error_at": "2026-12-17T12:14+01:00",
       "name": "Potted Groot"
     },
     "lego_set:40751-1:new": {
       "error": "chybí BrickLink klíče v GitHub secrets",
-      "error_at": "2026-12-16T16:37+01:00",
+      "error_at": "2026-12-17T12:14+01:00",
       "name": "Legolas & Gimli"
     },
     "pokemon_sealed:593355:new": {
@@ -65,15 +65,15 @@
         {
           "basis": "TCGplayer – tržní cena (US trh)",
           "currency": "USD",
-          "czk": 2746,
-          "orig": 119.89,
+          "czk": 2816,
+          "orig": 122.95,
           "source": "tcgplayer"
         }
       ],
       "basis": "Cardmarket – cenový trend (EU trh)",
-      "checked": "2026-12-16T16:37+01:00",
+      "checked": "2026-12-17T12:14+01:00",
       "currency": "EUR",
-      "czk": 3521,
+      "czk": 3539,
       "error": null,
       "history": [
         [
@@ -159,11 +159,15 @@
         [
           "2026-12-16",
           3521
+        ],
+        [
+          "2026-12-17",
+          3539
         ]
       ],
       "image": "https://tcgplayer-cdn.tcgplayer.com/product/593355_200w.jpg",
       "name": "Prismatic Evolutions Elite Trainer Box",
-      "orig": 143.59,
+      "orig": 144.34,
       "source": "cardmarket",
       "url": null
     },
@@ -172,15 +176,15 @@
         {
           "basis": "TCGplayer – tržní cena (US trh)",
           "currency": "USD",
-          "czk": 2406,
-          "orig": 105.06,
+          "czk": 2423,
+          "orig": 105.78,
           "source": "tcgplayer"
         }
       ],
       "basis": "Cardmarket – cenový trend (EU trh)",
-      "checked": "2026-12-16T16:37+01:00",
+      "checked": "2026-12-17T12:14+01:00",
       "currency": "EUR",
-      "czk": 1721,
+      "czk": 1694,
       "error": null,
       "history": [
         [
@@ -266,11 +270,15 @@
         [
           "2026-12-16",
           1721
+        ],
+        [
+          "2026-12-17",
+          1694
         ]
       ],
       "image": "https://tcgplayer-cdn.tcgplayer.com/product/593356_200w.jpg",
       "name": "Prismatic Evolutions Binder Collection",
-      "orig": 70.2,
+      "orig": 69.1,
       "source": "cardmarket",
       "url": null
     },
@@ -279,13 +287,13 @@
         {
           "basis": "TCGplayer – tržní cena (US trh)",
           "currency": "USD",
-          "czk": 843,
-          "orig": 36.81,
+          "czk": 836,
+          "orig": 36.52,
           "source": "tcgplayer"
         }
       ],
       "basis": "Cardmarket – cenový trend (EU trh)",
-      "checked": "2026-12-16T16:37+01:00",
+      "checked": "2026-12-17T12:14+01:00",
       "currency": "EUR",
       "czk": 983,
       "error": null,
@@ -373,6 +381,10 @@
         [
           "2026-12-16",
           983
+        ],
+        [
+          "2026-12-17",
+          983
         ]
       ],
       "image": "https://tcgplayer-cdn.tcgplayer.com/product/593359_200w.jpg",
@@ -429,5 +441,5 @@
       23821
     ]
   },
-  "updated": "2026-12-16T16:37+01:00"
+  "updated": "2026-12-17T12:14+01:00"
 }
