@@ -275,5 +275,30 @@
     "old_price": "229 000 Kč",
     "found_at": "16.12.2026 18:09",
     "price_drop_at": "16.12.2026 18:09"
+  },
+  {
+    "id": "211624454",
+    "title": "Volkswagen Golf 1.5 TSI 110kw DSG R-line",
+    "price": "269 000 Kč",
+    "details": "2017  ·  157 459 km  ·  Benzín  ·  Automatická  ·  Prostějov  ·  Zacpal Auto s.r.o.",
+    "link": "https://www.sauto.cz/osobni/detail/volkswagen/golf/211624454",
+    "image": "https://d19-a.sdn.cz/d_19/c_img_qI_B/nOyKxaW35pD8iRgHr9IpywWp/2406.jpeg?fl=exf|res,360,270,3|jpg,80,,1",
+    "eq": [
+      "carplay",
+      "heated"
+    ],
+    "found_at": "17.12.2026 01:55"
+  },
+  {
+    "id": "211624382",
+    "title": "Volkswagen Golf 2,0 TDI 85 kW Life DSG Záruka",
+    "price": "318 000 Kč",
+    "details": "2023  ·  176 777 km  ·  Nafta  ·  Automatická  ·  Tábor  ·  Andy-auta, s.r.o.",
+    "link": "https://www.sauto.cz/osobni/detail/volkswagen/golf/211624382",
+    "image": "https://d19-a.sdn.cz/d_19/c_img_qI_B/nOyKxaW35pDajimGjnIpxZ29/b2b1.jpeg?fl=exf|res,360,270,3|jpg,80,,1",
+    "eq": [
+      "carplay"
+    ],
+    "found_at": "17.12.2026 01:55"
   }
 ]

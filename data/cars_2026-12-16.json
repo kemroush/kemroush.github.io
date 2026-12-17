@@ -52,5 +52,133 @@
     "old_price": "739 000 Kč",
     "found_at": "16.12.2026 18:09",
     "price_drop_at": "16.12.2026 18:09"
+  },
+  {
+    "id": "211624700",
+    "title": "Mercedes-Benz Třídy C 200 4MATIC",
+    "price": "615 890 Kč",
+    "details": "2024  ·  16 100 km  ·  Benzín  ·  4×4  ·  Automatická  ·  Olomouc  ·  Mercedes-Benz, CENTRUM Moravia, spol. s r.o.",
+    "link": "https://www.sauto.cz/osobni/detail/mercedes-benz/tridy-c/211624700",
+    "image": "https://d19-a.sdn.cz/d_19/c_img_qI_B/kOeH76ZzJoCei4fIHTIp3Wrj/dc27.jpeg?fl=exf|res,360,270,3|jpg,80,,1",
+    "eq": [
+      "carplay",
+      "ambient",
+      "heated"
+    ],
+    "found_at": "17.12.2026 01:55"
+  },
+  {
+    "id": "211624232",
+    "title": "BMW Řada 2 220 Gran Coupe*Head-UP",
+    "price": "726 274 Kč",
+    "details": "2025  ·  35 900 km  ·  Benzín  ·  Automatická  ·  Hlavní město Praha  ·  AutoExpo Praha, s.r.o.",
+    "link": "https://www.sauto.cz/osobni/detail/bmw/rada-2/211624232",
+    "image": "https://d19-a.sdn.cz/d_19/c_img_qI_B/nOyKxaW35pCiQhHFs8Ipv6vw/0b16.jpeg?fl=exf|res,360,270,3|jpg,80,,1",
+    "eq": [
+      "carplay"
+    ],
+    "found_at": "17.12.2026 01:55"
+  },
+  {
+    "id": "211624211",
+    "title": "BMW Řada 1 118d M Sport*Kamera*Head-Up",
+    "price": "720 457 Kč",
+    "details": "2024  ·  52 356 km  ·  Nafta  ·  Automatická  ·  Hlavní město Praha  ·  AutoExpo Praha, s.r.o.",
+    "link": "https://www.sauto.cz/osobni/detail/bmw/rada-1/211624211",
+    "image": "https://d19-a.sdn.cz/d_19/c_img_qI_B/kOeH76ZzJoCLGiXFTmIpvy8U/ae14.jpeg?fl=exf|res,360,270,3|jpg,80,,1",
+    "found_at": "17.12.2026 01:55"
+  },
+  {
+    "id": "211624208",
+    "title": "BMW Řada 1 118d Sportline",
+    "price": "672 933 Kč",
+    "details": "2023  ·  28 100 km  ·  Nafta  ·  Automatická  ·  Hlavní město Praha  ·  AutoExpo Praha, s.r.o.",
+    "link": "https://www.sauto.cz/osobni/detail/bmw/rada-1/211624208",
+    "image": "https://d19-a.sdn.cz/d_19/c_img_qI_B/nOyKxaW35pDajimGBXIpvxQ6/8d3e.jpeg?fl=exf|res,360,270,3|jpg,80,,1",
+    "eq": [
+      "carplay"
+    ],
+    "found_at": "17.12.2026 01:55"
+  },
+  {
+    "id": "211624154",
+    "title": "BMW Řada 1 120d xDrive Sport Line*TAŽNÉ",
+    "price": "725 177 Kč",
+    "details": "2023  ·  66 323 km  ·  Nafta  ·  4×4  ·  Automatická  ·  Hlavní město Praha  ·  AutoExpo Praha, s.r.o.",
+    "link": "https://www.sauto.cz/osobni/detail/bmw/rada-1/211624154",
+    "image": "https://d19-a.sdn.cz/d_19/c_img_qI_B/oO2AMzH38tJY82G1TIpvaDt/557f.jpeg?fl=exf|res,360,270,3|jpg,80,,1",
+    "eq": [
+      "carplay"
+    ],
+    "found_at": "17.12.2026 01:55"
+  },
+  {
+    "id": "211580660",
+    "title": "BMW Řada 3 320e, PHEV, ČR, Nehavarováno!!",
+    "price": "589 000 Kč",
+    "details": "2022  ·  99 900 km  ·  Hybridní  ·  Automatická  ·  Praha-západ  ·  Soukromý",
+    "link": "https://www.sauto.cz/osobni/detail/bmw/rada-3/211580660",
+    "image": "https://d19-a.sdn.cz/d_19/c_img_qI_A/n10alaFkBvRVLOyYIkYEXE/b247.jpeg?fl=exf|res,360,270,3|jpg,80,,1",
+    "eq": [
+      "carplay",
+      "ambient",
+      "heated"
+    ],
+    "old_price": "599 000 Kč",
+    "found_at": "17.12.2026 01:55",
+    "price_drop_at": "17.12.2026 01:55"
+  },
+  {
+    "id": "211108170",
+    "title": "Mercedes-Benz CLA 200d Shooting Brake",
+    "price": "679 000 Kč",
+    "details": "2024  ·  29 000 km  ·  Nafta  ·  Automatická  ·  České Budějovice  ·  AutoWallis České Budějovice a.s. - Mercedes Benz",
+    "link": "https://www.sauto.cz/osobni/detail/mercedes-benz/cla/211108170",
+    "image": "https://d19-a.sdn.cz/d_19/c_img_qF_B/k0OqwCKRIhAnEOSHzjw6t/839c.jpeg?fl=exf|res,360,270,3|jpg,80,,1",
+    "eq": [
+      "ambient",
+      "heated"
+    ],
+    "old_price": "699 000 Kč",
+    "found_at": "17.12.2026 01:55",
+    "price_drop_at": "17.12.2026 01:55"
+  },
+  {
+    "id": "211033164",
+    "title": "Mercedes-Benz Třídy A A 200d AMG",
+    "price": "725 000 Kč",
+    "details": "2025  ·  9 000 km  ·  Nafta  ·  Automatická  ·  České Budějovice  ·  AutoWallis České Budějovice a.s. - Mercedes Benz",
+    "link": "https://www.sauto.cz/osobni/detail/mercedes-benz/tridy-a/211033164",
+    "image": "https://d19-a.sdn.cz/d_19/c_img_qF_B/nOdL4BtPEyCly89CdVHzmrta/2dcd.jpeg?fl=exf|res,360,270,3|jpg,80,,1",
+    "eq": [
+      "carplay",
+      "ambient",
+      "heated"
+    ],
+    "old_price": "739 000 Kč",
+    "found_at": "17.12.2026 01:55",
+    "price_drop_at": "17.12.2026 01:55"
+  },
+  {
+    "id": "mns:25069",
+    "title": "Mercedes-Benz Třída A 200d AMG",
+    "price": "725 001 Kč",
+    "details": "Třída A 200d AMG  ·  2025  ·  9 000 km  ·  Nafta  ·  AutoWallis České Budějovice a.s.",
+    "link": "https://www.mercedesnasklade.cz/detail/25069",
+    "image": "https://www.mercedesnasklade.cz/media/cache/thumbnail_grid/images/08728404_1.jpg",
+    "old_price": "739 000 Kč",
+    "found_at": "17.12.2026 01:55",
+    "price_drop_at": "17.12.2026 01:55"
+  },
+  {
+    "id": "mns:25153",
+    "title": "Mercedes-Benz CLA 200d Shooting Brake",
+    "price": "679 000 Kč",
+    "details": "CLA 200d Shooting Brake  ·  2024  ·  29 000 km  ·  Nafta  ·  AutoWallis České Budějovice a.s.",
+    "link": "https://www.mercedesnasklade.cz/detail/25153",
+    "image": "https://www.mercedesnasklade.cz/media/cache/thumbnail_grid/images/08728427_1.jpg",
+    "old_price": "699 000 Kč",
+    "found_at": "17.12.2026 01:55",
+    "price_drop_at": "17.12.2026 01:55"
   }
 ]
