@@ -1,0 +1,87 @@
+[
+  {
+    "id": "211631279",
+    "title": "Škoda Fabia STYLE PLUS DSG 1,5TSi 110kW",
+    "price": "369 888 Kč",
+    "details": "2022  ·  86 924 km  ·  Benzín  ·  Automatická  ·  Praha-východ  ·  BENO Říčany, s.r.o.",
+    "link": "https://www.sauto.cz/osobni/detail/skoda/fabia/211631279",
+    "image": "https://d19-a.sdn.cz/d_19/c_img_qI_B/kOeH76ZzJoCLGiXIayIqankB/cd74.jpeg?fl=exf|res,360,270,3|jpg,80,,1",
+    "eq": [
+      "heated"
+    ],
+    "found_at": "18.12.2026 13:38"
+  },
+  {
+    "id": "210098090",
+    "title": "Volkswagen Golf 2letá záruka ZDARMA",
+    "price": "296 000 Kč",
+    "details": "2022  ·  175 122 km  ·  Nafta  ·  Automatická  ·  Hlavní město Praha  ·  Autodraft",
+    "link": "https://www.sauto.cz/osobni/detail/volkswagen/golf/210098090",
+    "image": "https://d19-a.sdn.cz/d_19/c_img_qD_A/kQMlcCt5zmwiaBz0gHLrkiX/a916.jpeg?fl=exf|res,360,270,3|jpg,80,,1",
+    "eq": [
+      "heated"
+    ],
+    "old_price": "328 000 Kč",
+    "found_at": "18.12.2026 13:38",
+    "price_drop_at": "18.12.2026 13:38"
+  },
+  {
+    "id": "211629314",
+    "title": "Volkswagen Golf 1,5 TSi 96kW DSG",
+    "price": "238 000 Kč",
+    "details": "2018  ·  108 000 km  ·  Benzín  ·  Automatická  ·  Liberec  ·  JoLaCar Liberec, s.r.o.",
+    "link": "https://www.sauto.cz/osobni/detail/volkswagen/golf/211629314",
+    "image": "https://d19-a.sdn.cz/d_19/c_img_qI_B/oO2AMzH38tJY82JOSIqQwEK/8cd2.jpeg?fl=exf|res,360,270,3|jpg,80,,1",
+    "eq": [
+      "carplay"
+    ],
+    "old_price": "248 000 Kč",
+    "found_at": "18.12.2026 13:38",
+    "price_drop_at": "18.12.2026 13:38"
+  },
+  {
+    "id": "211539957",
+    "title": "Škoda Scala 1.5 TSi,1.maj,ČR,Style",
+    "price": "339 000 Kč",
+    "details": "2023  ·  120 726 km  ·  Benzín  ·  Automatická  ·  Hlavní město Praha  ·  Auto ESA",
+    "link": "https://www.sauto.cz/osobni/detail/skoda/scala/211539957",
+    "image": "https://d19-a.sdn.cz/d_19/c_img_qI_A/n10alaFkP4pDIwAIjpgNO/8ebd.jpeg?fl=exf|res,360,270,3|jpg,80,,1",
+    "eq": [
+      "carplay",
+      "heated"
+    ],
+    "old_price": "365 000 Kč",
+    "found_at": "18.12.2026 13:38",
+    "price_drop_at": "18.12.2026 13:38"
+  },
+  {
+    "id": "211517520",
+    "title": "Seat Leon 1.5TSi,2.maj,ČR,DSG,LED",
+    "price": "341 100 Kč",
+    "details": "2020  ·  70 164 km  ·  Benzín  ·  Automatická  ·  Hlavní město Praha  ·  Auto ESA",
+    "link": "https://www.sauto.cz/osobni/detail/seat/leon/211517520",
+    "image": "https://d19-a.sdn.cz/d_19/c_img_qH_C/kPXU1fy4LrDfmLPD4fgIgKApo/1d93.jpeg?fl=exf|res,360,270,3|jpg,80,,1",
+    "eq": [
+      "carplay",
+      "ambient",
+      "heated"
+    ],
+    "old_price": "350 000 Kč",
+    "found_at": "18.12.2026 13:38",
+    "price_drop_at": "18.12.2026 13:38"
+  },
+  {
+    "id": "211163352",
+    "title": "Mercedes-Benz CLA 180 Shooting Brake",
+    "price": "269 000 Kč",
+    "details": "2016  ·  179 000 km  ·  Benzín  ·  Automatická  ·  Zlín  ·  Renocar Synot, a.s.",
+    "link": "https://www.sauto.cz/osobni/detail/mercedes-benz/cla/211163352",
+    "image": "https://d19-a.sdn.cz/d_19/c_img_qF_B/k0OqwCKRDgcHsDfgH3Gj2J/460b.jpeg?fl=exf|res,360,270,3|jpg,80,,1",
+    "eq": [
+      "heated"
+    ],
+    "old_price": "279 000 Kč",
+    "found_at": "18.12.2026 13:38",
+    "price_drop_at": "18.12.2026 13:38"
+  }
+]

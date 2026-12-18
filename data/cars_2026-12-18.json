@@ -1,0 +1,73 @@
+[
+  {
+    "id": "210287132",
+    "title": "Mercedes-Benz Třídy E E 200 4MATIC*AVANTGARDE*ČR 1.M",
+    "price": "748 000 Kč",
+    "details": "2022  ·  50 742 km  ·  Benzín  ·  4×4  ·  Automatická  ·  Znojmo  ·  STOP CARS s.r.o.",
+    "link": "https://www.sauto.cz/osobni/detail/mercedes-benz/tridy-e/210287132",
+    "image": "https://d19-a.sdn.cz/d_19/c_img_qA_B/kcHp2YdDtCJexH47LGZyJkH/a657.jpeg?fl=exf|res,360,270,3|jpg,80,,1",
+    "eq": [
+      "carplay",
+      "ambient",
+      "heated"
+    ],
+    "found_at": "18.12.2026 13:38"
+  },
+  {
+    "id": "211580660",
+    "title": "BMW Řada 3 320e, PHEV, ČR, Nehavarováno!!",
+    "price": "569 000 Kč",
+    "details": "2022  ·  99 900 km  ·  Hybridní  ·  Automatická  ·  Praha-západ  ·  Soukromý",
+    "link": "https://www.sauto.cz/osobni/detail/bmw/rada-3/211580660",
+    "image": "https://d19-a.sdn.cz/d_19/c_img_qI_A/n10alaFkBvRVLOyYIkYEXE/b247.jpeg?fl=exf|res,360,270,3|jpg,80,,1",
+    "eq": [
+      "carplay",
+      "ambient",
+      "heated"
+    ],
+    "old_price": "589 000 Kč",
+    "found_at": "18.12.2026 13:38",
+    "price_drop_at": "18.12.2026 13:38"
+  },
+  {
+    "id": "211557150",
+    "title": "Mercedes-Benz Třídy A A 250e AMG Line",
+    "price": "719 000 Kč",
+    "details": "2026  ·  15 440 km  ·  Hybridní  ·  Automatická  ·  Rakovník  ·  We Do Premium Cars",
+    "link": "https://www.sauto.cz/osobni/detail/mercedes-benz/tridy-a/211557150",
+    "image": "https://d19-a.sdn.cz/d_19/c_img_qI_A/kPXN5fHMVvB9gHPC7PIhceyK/c163.jpeg?fl=exf|res,360,270,3|jpg,80,,1",
+    "eq": [
+      "carplay",
+      "ambient",
+      "heated"
+    ],
+    "old_price": "739 000 Kč",
+    "found_at": "18.12.2026 13:38",
+    "price_drop_at": "18.12.2026 13:38"
+  },
+  {
+    "id": "211230192",
+    "title": "BMW X2 2.0d 140kW XDrive M-Paket",
+    "price": "674 900 Kč",
+    "details": "2023  ·  80 774 km  ·  Nafta  ·  4×4  ·  Automatická  ·  Kladno  ·  AUTOBOND PLUS s.r.o.",
+    "link": "https://www.sauto.cz/osobni/detail/bmw/x2/211230192",
+    "image": "https://d19-a.sdn.cz/d_19/c_img_qG_A/nCR9NVflLCsdQ6OtEIAjOHb/b168.jpeg?fl=exf|res,360,270,3|jpg,80,,1",
+    "eq": [
+      "heated"
+    ],
+    "old_price": "699 900 Kč",
+    "found_at": "18.12.2026 13:38",
+    "price_drop_at": "18.12.2026 13:38"
+  },
+  {
+    "id": "bmwojete:270201",
+    "title": "BMW 118d",
+    "price": "688 000 Kč",
+    "details": "2025  ·  15 629 km  ·  Diesel  ·  AutoWallis",
+    "link": "https://nabidky.bmw.cz/ojete/hledat/detaily/270201/",
+    "image": "https://nabidky.bmw.cz/ojete/api/v1/ems/bmw-used-cs_CZ/vehicle/704/3badee93bb5066d1f934a160e74bf8ec/270201?2026-12-18T12:35:04+00:00",
+    "old_price": "698 000 Kč",
+    "found_at": "18.12.2026 13:38",
+    "price_drop_at": "18.12.2026 13:38"
+  }
+]
