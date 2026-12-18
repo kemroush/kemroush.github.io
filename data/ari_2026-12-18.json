@@ -83,5 +83,170 @@
     "old_price": "279 000 Kč",
     "found_at": "18.12.2026 13:38",
     "price_drop_at": "18.12.2026 13:38"
+  },
+  {
+    "id": "211636688",
+    "title": "Peugeot 2008 1.5 Blue-HDi 75 kW Active",
+    "price": "229 900 Kč",
+    "details": "2019  ·  66 800 km  ·  Nafta  ·  Automatická  ·  Hlavní město Praha  ·  Direct auto I Zánovní a ojetá auta",
+    "link": "https://www.sauto.cz/osobni/detail/peugeot/2008/211636688",
+    "image": "https://d19-a.sdn.cz/d_19/c_img_qI_B/oO2AMzH38tDoAVbKNWIq6zwh/b26e.jpeg?fl=exf|res,360,270,3|jpg,80,,1",
+    "found_at": "18.12.2026 20:44"
+  },
+  {
+    "id": "211636034",
+    "title": "Volkswagen Golf BlueMotion DSG",
+    "price": "199 000 Kč",
+    "details": "2014  ·  149 000 km  ·  Nafta  ·  Automatická  ·  Brno-město  ·  Soukromý",
+    "link": "https://www.sauto.cz/osobni/detail/volkswagen/golf/211636034",
+    "image": "https://d19-a.sdn.cz/d_19/c_img_qI_B/nOyKxaW35pCiQhHMvyIq4Ae6/cad0.jpeg?fl=exf|res,360,270,3|jpg,80,,1",
+    "found_at": "18.12.2026 20:44"
+  },
+  {
+    "id": "211636142",
+    "title": "Mazda 3 2,0 i AUTOMAT PLNÝ SERVIS NAVI",
+    "price": "289 900 Kč",
+    "details": "2016  ·  144 200 km  ·  Benzín  ·  Automatická  ·  Hlavní město Praha  ·  AUTO JEREMIÁŠOVA, s.r.o.",
+    "link": "https://www.sauto.cz/osobni/detail/mazda/3/211636142",
+    "image": "https://d19-a.sdn.cz/d_19/c_img_qI_B/nOyKxaW35pDajimMAZIq34Rx/fd6a.jpeg?fl=exf|res,360,270,3|jpg,80,,1",
+    "found_at": "18.12.2026 20:44"
+  },
+  {
+    "id": "211635695",
+    "title": "BMW Řada 1 118d",
+    "price": "299 000 Kč",
+    "details": "2017  ·  122 000 km  ·  Nafta  ·  Automatická  ·  Hlavní město Praha  ·  Soukromý",
+    "link": "https://www.sauto.cz/osobni/detail/bmw/rada-1/211635695",
+    "image": "https://d19-a.sdn.cz/d_19/c_img_qI_B/oO2AMzH38tJY82LsLIq3Hgw/46e4.jpeg?fl=exf|res,360,270,3|jpg,80,,1",
+    "found_at": "18.12.2026 20:44"
+  },
+  {
+    "id": "211635437",
+    "title": "Volkswagen Golf DSG 110 KW 2,0 TDI",
+    "price": "189 999 Kč",
+    "details": "2015  ·  225 328 km  ·  Nafta  ·  Automatická  ·  Děčín  ·  Petr Lopušan - autocentrum",
+    "link": "https://www.sauto.cz/osobni/detail/volkswagen/golf/211635437",
+    "image": "https://d19-a.sdn.cz/d_19/c_img_qI_B/kOeH76ZzJoCNDb2JI0Iq2E78/e75a.jpeg?fl=exf|res,360,270,3|jpg,80,,1",
+    "eq": [
+      "heated"
+    ],
+    "found_at": "18.12.2026 20:44"
+  },
+  {
+    "id": "211613114",
+    "title": "Audi A3 1.6 TDI S line",
+    "price": "335 000 Kč",
+    "details": "2016  ·  90 000 km  ·  Nafta  ·  Automatická  ·  Hlavní město Praha  ·  Soukromý",
+    "link": "https://www.sauto.cz/osobni/detail/audi/a3/211613114",
+    "image": "https://d19-a.sdn.cz/d_19/c_img_qI_B/kOeH76ZzJoBWSbrNAlIq044g/ea92.jpeg?fl=exf|res,360,270,3|jpg,80,,1",
+    "eq": [
+      "carplay"
+    ],
+    "found_at": "18.12.2026 20:44"
+  },
+  {
+    "id": "210203542",
+    "title": "Seat Leon 2.0TDi FR DSG 150k 1.MAJIT. ČR",
+    "price": "329 000 Kč",
+    "details": "2022  ·  180 000 km  ·  Nafta  ·  Automatická  ·  Ostrava-město  ·  AUTO007",
+    "link": "https://www.sauto.cz/osobni/detail/seat/leon/210203542",
+    "image": "https://d19-a.sdn.cz/d_19/c_img_qD_C/kOyy3Gv43yBJIAKcihHUz9MJ/4c2b.jpeg?fl=exf|res,360,270,3|jpg,80,,1",
+    "eq": [
+      "carplay",
+      "heated"
+    ],
+    "found_at": "18.12.2026 20:44"
+  },
+  {
+    "id": "210218657",
+    "title": "Volkswagen Golf 1,5 TSI 110kW DSG Edice Sound",
+    "price": "307 900 Kč",
+    "details": "2017  ·  129 000 km  ·  Benzín  ·  Automatická  ·  Praha-západ  ·  GROUP wagen s.r.o.",
+    "link": "https://www.sauto.cz/osobni/detail/volkswagen/golf/210218657",
+    "image": "https://d19-a.sdn.cz/d_19/c_img_qA_A/kcHp2YdDtCJexHeyBGS1cJf/d5a8.jpeg?fl=exf|res,360,270,3|jpg,80,,1",
+    "eq": [
+      "carplay",
+      "heated"
+    ],
+    "old_price": "308 900 Kč",
+    "found_at": "18.12.2026 20:44",
+    "price_drop_at": "18.12.2026 20:44"
+  },
+  {
+    "id": "211603568",
+    "title": "Peugeot 2008 ALLURE PACK 1.5BHDi 130 EAT8",
+    "price": "359 000 Kč",
+    "details": "2021  ·  17 510 km  ·  Nafta  ·  Automatická  ·  Hodonín  ·  Jonal, spol. s r.o.",
+    "link": "https://www.sauto.cz/osobni/detail/peugeot/2008/211603568",
+    "image": "https://d19-a.sdn.cz/d_19/c_img_qI_A/oO2vAwAnTpCstAEL42ImvbQe/8062.jpeg?fl=exf|res,360,270,3|jpg,80,,1",
+    "eq": [
+      "carplay",
+      "ambient",
+      "heated"
+    ],
+    "old_price": "369 000 Kč",
+    "found_at": "18.12.2026 20:44",
+    "price_drop_at": "18.12.2026 20:44"
+  },
+  {
+    "id": "210587642",
+    "title": "Škoda Scala 1.5 TSi,ČR,Style,DSG",
+    "price": "245 000 Kč",
+    "details": "2022  ·  192 160 km  ·  Benzín  ·  Automatická  ·  Hlavní město Praha  ·  Auto ESA",
+    "link": "https://www.sauto.cz/osobni/detail/skoda/scala/210587642",
+    "image": "https://d19-a.sdn.cz/d_19/c_img_qC_B/kQMlcCt5zmChFvGHeqG6SBke/b0f8.jpeg?fl=exf|res,360,270,3|jpg,80,,1",
+    "eq": [
+      "carplay",
+      "heated"
+    ],
+    "old_price": "255 000 Kč",
+    "found_at": "18.12.2026 20:44",
+    "price_drop_at": "18.12.2026 20:44"
+  },
+  {
+    "id": "211583735",
+    "title": "Škoda Scala 1.5 TSI Style, Automat, DPH",
+    "price": "349 000 Kč",
+    "details": "2023  ·  117 900 km  ·  Benzín  ·  Automatická  ·  Zlín  ·  Soukromý",
+    "link": "https://www.sauto.cz/osobni/detail/skoda/scala/211583735",
+    "image": "https://d19-a.sdn.cz/d_19/c_img_qI_A/kcJT5HGapDsH6mRweIkkJkE/ebe4.jpeg?fl=exf|res,360,270,3|jpg,80,,1",
+    "eq": [
+      "carplay",
+      "ambient",
+      "heated"
+    ],
+    "old_price": "359 000 Kč",
+    "found_at": "18.12.2026 20:44",
+    "price_drop_at": "18.12.2026 20:44"
+  },
+  {
+    "id": "211430676",
+    "title": "Toyota Corolla 1,8 Hybrid Comfort AT",
+    "price": "285 000 Kč",
+    "details": "2020  ·  192 877 km  ·  Hybridní  ·  Automatická  ·  Praha-západ  ·  Auto RUPEXIM",
+    "link": "https://www.sauto.cz/osobni/detail/toyota/corolla/211430676",
+    "image": "https://d19-a.sdn.cz/d_19/c_img_qH_A/nQO0xPd86TDi9WNFrtvIUrRor/085c.jpeg?fl=exf|res,360,270,3|jpg,80,,1",
+    "eq": [
+      "carplay",
+      "ambient",
+      "heated"
+    ],
+    "old_price": "315 001 Kč",
+    "found_at": "18.12.2026 20:44",
+    "price_drop_at": "18.12.2026 20:44"
+  },
+  {
+    "id": "210912505",
+    "title": "Škoda Scala Style Emotion 1,5 Tsi 110 Kw D",
+    "price": "359 000 Kč",
+    "details": "2020  ·  96 762 km  ·  Benzín  ·  Automatická  ·  Louny  ·  OKIM, spol. s r. o. Louny",
+    "link": "https://www.sauto.cz/osobni/detail/skoda/scala/210912505",
+    "image": "https://d19-a.sdn.cz/d_19/c_img_qI_A/n10alaFkP4pDDygIitiN4/86a6.jpeg?fl=exf|res,360,270,3|jpg,80,,1",
+    "eq": [
+      "heated"
+    ],
+    "old_price": "379 000 Kč",
+    "found_at": "18.12.2026 20:44",
+    "price_drop_at": "18.12.2026 20:44"
   }
 ]

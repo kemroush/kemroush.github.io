@@ -69,5 +69,77 @@
     "old_price": "698 000 Kč",
     "found_at": "18.12.2026 13:38",
     "price_drop_at": "18.12.2026 13:38"
+  },
+  {
+    "id": "211635875",
+    "title": "BMW Řada 3 BMW 320i Touring M Sport 135kw",
+    "price": "750 000 Kč",
+    "details": "2023  ·  81 774 km  ·  Benzín  ·  Automatická  ·  Benešov  ·  Soukromý",
+    "link": "https://www.sauto.cz/osobni/detail/bmw/rada-3/211635875",
+    "image": "https://d19-a.sdn.cz/d_19/c_img_qI_B/oO2AMzH38tDoAVbJ1oIq4Li2/c508.jpeg?fl=exf|res,360,270,3|jpg,80,,1",
+    "eq": [
+      "carplay",
+      "heated"
+    ],
+    "found_at": "18.12.2026 20:44"
+  },
+  {
+    "id": "211635326",
+    "title": "Mercedes-Benz GLA 2,0 200d 4MATIC PROGRESSIVE",
+    "price": "650 000 Kč",
+    "details": "2022  ·  91 745 km  ·  Nafta  ·  4×4  ·  Automatická  ·  Zlín  ·  SAMOHÝL MB, a.s. - Certified",
+    "link": "https://www.sauto.cz/osobni/detail/mercedes-benz/gla/211635326",
+    "image": "https://d19-a.sdn.cz/d_19/c_img_qI_B/nOyKxaW35pCh97ZNWLIq1tMq/368c.jpeg?fl=exf|res,360,270,3|jpg,80,,1",
+    "eq": [
+      "ambient",
+      "heated"
+    ],
+    "found_at": "18.12.2026 20:44"
+  },
+  {
+    "id": "211634171",
+    "title": "Mini Cooper 1.5i AUTOMAT LED NAVI",
+    "price": "419 999 Kč",
+    "details": "2019  ·  37 525 km  ·  Benzín  ·  Automatická  ·  Hlavní město Praha  ·  MAMA CAR a.s.",
+    "link": "https://www.sauto.cz/osobni/detail/mini/cooper/211634171",
+    "image": "https://d19-a.sdn.cz/d_19/c_img_qI_B/oO2AMzH38tBgAQpLO6IqyT1l/39c4.jpeg?fl=exf|res,360,270,3|jpg,80,,1",
+    "eq": [
+      "heated"
+    ],
+    "found_at": "18.12.2026 20:44"
+  },
+  {
+    "id": "mns:26624",
+    "title": "Mercedes-Benz Třída C 220d 4MATIC AMG Kombi",
+    "price": "549 000 Kč",
+    "details": "Třída C 220d 4MATIC AMG Kombi  ·  2021  ·  95 000 km  ·  Nafta  ·  4×4  ·  AutoWallis České Budějovice a.s.",
+    "link": "https://www.mercedesnasklade.cz/detail/26624",
+    "image": "https://www.mercedesnasklade.cz/build/images/placeholder_mb.891db290.jpg",
+    "found_at": "18.12.2026 20:44"
+  },
+  {
+    "id": "mns:26621",
+    "title": "Mercedes-Benz GLA 200d 4MATIC PROGRESSIVE",
+    "price": "650 000 Kč",
+    "details": "GLA 200d 4MATIC PROGRESSIVE  ·  2022  ·  91 745 km  ·  Nafta  ·  4×4  ·  SAMOHÝL MB a.s.",
+    "link": "https://www.mercedesnasklade.cz/detail/26621",
+    "image": "https://www.mercedesnasklade.cz/media/cache/thumbnail_grid/images/f7e6d9a3-0a4f-46b4-a750-d4c4b423eb81.jpeg",
+    "found_at": "18.12.2026 20:44"
+  },
+  {
+    "id": "211101453",
+    "title": "Mercedes-Benz GLB 2,0 200d 4MATIC NAVI KAMERA ČR",
+    "price": "650 000 Kč",
+    "details": "2023  ·  79 667 km  ·  Nafta  ·  4×4  ·  Automatická  ·  Brno-město  ·  AutoPalace Brno",
+    "link": "https://www.sauto.cz/osobni/detail/mercedes-benz/glb/211101453",
+    "image": "https://d19-a.sdn.cz/d_19/c_img_qF_B/nOdL4BtPEyBiPBFDHFHxR8Or/b3f1.jpeg?fl=exf|res,360,270,3|jpg,80,,1",
+    "eq": [
+      "carplay",
+      "ambient",
+      "heated"
+    ],
+    "old_price": "670 000 Kč",
+    "found_at": "18.12.2026 20:44",
+    "price_drop_at": "18.12.2026 20:44"
   }
 ]
