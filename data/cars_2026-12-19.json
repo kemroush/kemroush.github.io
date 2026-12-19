@@ -1,0 +1,86 @@
+[
+  {
+    "id": "211637444",
+    "title": "Mercedes-Benz CLA odečet DPH, záruka 1 rok",
+    "price": "730 000 Kč",
+    "details": "2022  ·  59 000 km  ·  Nafta  ·  Automatická  ·  Brno-město  ·  Soukromý",
+    "link": "https://www.sauto.cz/osobni/detail/mercedes-benz/cla/211637444",
+    "image": "https://d19-a.sdn.cz/d_19/c_img_qI_B/nOyKxaW35pHThPP27IrWYFp/1814.jpeg?fl=exf|res,360,270,3|jpg,80,,1",
+    "eq": [
+      "carplay",
+      "ambient",
+      "heated"
+    ],
+    "found_at": "19.12.2026 12:58"
+  },
+  {
+    "id": "210538109",
+    "title": "Mercedes-Benz GLA Mercedes GLA 200d, nebourane!",
+    "price": "609 000 Kč",
+    "details": "2020  ·  87 000 km  ·  Nafta  ·  Automatická  ·  Praha-východ  ·  Soukromý",
+    "link": "https://www.sauto.cz/osobni/detail/mercedes-benz/gla/210538109",
+    "image": "https://d19-a.sdn.cz/d_19/c_img_qC_A/kQMlcCt5zmD87zEDTcGynBqd/f455.jpeg?fl=exf|res,360,270,3|jpg,80,,1",
+    "eq": [
+      "carplay",
+      "ambient"
+    ],
+    "found_at": "19.12.2026 12:58"
+  },
+  {
+    "id": "211125645",
+    "title": "BMW X3 30e xDrive X-Line Navi HUD DPH",
+    "price": "678 000 Kč",
+    "details": "2021  ·  91 593 km  ·  Hybridní  ·  4×4  ·  Automatická  ·  Brno-město  ·  Tokra Automobily CZ s.r.o.",
+    "link": "https://www.sauto.cz/osobni/detail/bmw/x3/211125645",
+    "image": "https://d19-a.sdn.cz/d_19/c_img_qF_B/k0OqwCKRCO7AFVbHzLqe9/1eca.jpeg?fl=exf|res,360,270,3|jpg,80,,1",
+    "eq": [
+      "carplay",
+      "ambient",
+      "heated"
+    ],
+    "old_price": "698 000 Kč",
+    "found_at": "19.12.2026 12:58",
+    "price_drop_at": "19.12.2026 12:58"
+  },
+  {
+    "id": "211564559",
+    "title": "BMW Řada 3 2,0 320d AT NAVIGACE 1. MAJ ČR",
+    "price": "700 000 Kč",
+    "details": "2023  ·  88 467 km  ·  Nafta  ·  Automatická  ·  Brno-město  ·  AutoPalace Brno",
+    "link": "https://www.sauto.cz/osobni/detail/bmw/rada-3/211564559",
+    "image": "https://d19-a.sdn.cz/d_19/c_img_qI_A/oPvYHKMQ9XC1eTiDXrIiElRW/dc61.jpeg?fl=exf|res,360,270,3|jpg,80,,1",
+    "eq": [
+      "carplay"
+    ],
+    "old_price": "715 000 Kč",
+    "found_at": "19.12.2026 12:58",
+    "price_drop_at": "19.12.2026 12:58"
+  },
+  {
+    "id": "211444434",
+    "title": "BMW X1 xDrive 18d Automat LED TAŽNÉ",
+    "price": "489 990 Kč",
+    "details": "2022  ·  69 700 km  ·  Nafta  ·  4×4  ·  Automatická  ·  Pardubice  ·  Auto Vašíček",
+    "link": "https://www.sauto.cz/osobni/detail/bmw/x1/211444434",
+    "image": "https://d19-a.sdn.cz/d_19/c_img_qH_A/kb4JgeTdkC4TclGJbJIV06FI/1195.jpeg?fl=exf|res,360,270,3|jpg,80,,1",
+    "eq": [
+      "carplay",
+      "ambient",
+      "heated"
+    ],
+    "old_price": "529 990 Kč",
+    "found_at": "19.12.2026 12:58",
+    "price_drop_at": "19.12.2026 12:58"
+  },
+  {
+    "id": "bmwojete:275627",
+    "title": "MINI Cooper S ALL4 Countryman",
+    "price": "529 000 Kč",
+    "details": "2019  ·  67 803 km  ·  Benzín  ·  4×4  ·  Renocar a.s., Praha",
+    "link": "https://nabidky.bmw.cz/ojete/hledat/detaily/275627/",
+    "image": "https://nabidky.bmw.cz/ojete/api/v1/ems/bmw-used-cs_CZ/vehicle/704/3badee93bb5066d1f934a160e74bf8ec/275627?2026-08-26T09:29:09+00:00",
+    "old_price": "569 000 Kč",
+    "found_at": "19.12.2026 12:58",
+    "price_drop_at": "19.12.2026 12:58"
+  }
+]

@@ -1,0 +1,110 @@
+[
+  {
+    "id": "211637561",
+    "title": "Seat Leon Sportstourer FR 2.0TDI 110KW",
+    "price": "299 900 Kč",
+    "details": "2022  ·  191 000 km  ·  Nafta  ·  Automatická  ·  Žďár nad Sázavou  ·  Autobazar VYSOČINA s.r.o.",
+    "link": "https://www.sauto.cz/osobni/detail/seat/leon/211637561",
+    "image": "https://d19-a.sdn.cz/d_19/c_img_qI_B/oO2AMzH38tJY82OSEIrXGJY/623e.jpeg?fl=exf|res,360,270,3|jpg,80,,1",
+    "eq": [
+      "ambient",
+      "heated"
+    ],
+    "found_at": "19.12.2026 12:58"
+  },
+  {
+    "id": "211637543",
+    "title": "Toyota Auris 1.8 73 kW e-CVT",
+    "price": "229 900 Kč",
+    "details": "2018  ·  150 689 km  ·  Hybridní  ·  Automatická  ·  Hlavní město Praha  ·  Direct auto I Zánovní a ojetá auta",
+    "link": "https://www.sauto.cz/osobni/detail/toyota/auris/211637543",
+    "image": "https://d19-a.sdn.cz/d_19/c_img_qI_B/kOeH76ZzJoBWSbrPNsIrW1Cg/afda.jpeg?fl=exf|res,360,270,3|jpg,80,,1",
+    "eq": [
+      "heated"
+    ],
+    "found_at": "19.12.2026 12:58"
+  },
+  {
+    "id": "211543641",
+    "title": "Volkswagen Golf 1,5 eTSI DSG KAMERA VÝHŘEV ČR",
+    "price": "390 000 Kč",
+    "details": "2023  ·  113 851 km  ·  Hybridní  ·  Automatická  ·  Brno-město  ·  AutoPalace Brno",
+    "link": "https://www.sauto.cz/osobni/detail/volkswagen/golf/211543641",
+    "image": "https://d19-a.sdn.cz/d_19/c_img_qH_C/nPx0D3Tir8CBUdfBNz0IgZMTi/3e21.jpeg?fl=exf|res,360,270,3|jpg,80,,1",
+    "eq": [
+      "carplay",
+      "ambient",
+      "heated"
+    ],
+    "found_at": "19.12.2026 12:58"
+  },
+  {
+    "id": "206984289",
+    "title": "BMW Řada 1 120d 110kW B47 AT8 Kůže DPH",
+    "price": "298 999 Kč",
+    "details": "2017  ·  198 977 km  ·  Nafta  ·  Automatická  ·  Kutná Hora  ·  Autocentrum Blu Car",
+    "link": "https://www.sauto.cz/osobni/detail/bmw/rada-1/206984289",
+    "image": "https://d19-a.sdn.cz/d_19/c_img_gU_0/KOVJfb.jpeg?fl=exf|res,360,270,3|jpg,80,,1",
+    "old_price": "310 000 Kč",
+    "found_at": "19.12.2026 12:58",
+    "price_drop_at": "19.12.2026 12:58"
+  },
+  {
+    "id": "211445517",
+    "title": "Mercedes-Benz Třídy A A180 - Servisováno u MB",
+    "price": "329 000 Kč",
+    "details": "2018  ·  155 232 km  ·  Benzín  ·  Automatická  ·  Pardubice  ·  Soukromý",
+    "link": "https://www.sauto.cz/osobni/detail/mercedes-benz/tridy-a/211445517",
+    "image": "https://d19-a.sdn.cz/d_19/c_img_qH_B/nQO0xPd86TDrSmqLKRIV51Ar/2812.jpeg?fl=exf|res,360,270,3|jpg,80,,1",
+    "eq": [
+      "ambient"
+    ],
+    "old_price": "330 000 Kč",
+    "found_at": "19.12.2026 12:58",
+    "price_drop_at": "19.12.2026 12:58"
+  },
+  {
+    "id": "211554852",
+    "title": "Mercedes-Benz Třídy A Mercedes A180D, AMG packet",
+    "price": "319 000 Kč",
+    "details": "2016  ·  118 900 km  ·  Nafta  ·  Automatická  ·  Tábor  ·  Soukromý",
+    "link": "https://www.sauto.cz/osobni/detail/mercedes-benz/tridy-a/211554852",
+    "image": "https://d19-a.sdn.cz/d_19/c_img_qI_A/nPxyUobgwKB3qltCJjIhWAVr/1082.jpeg?fl=exf|res,360,270,3|jpg,80,,1",
+    "eq": [
+      "carplay",
+      "ambient",
+      "heated"
+    ],
+    "old_price": "350 000 Kč",
+    "found_at": "19.12.2026 12:58",
+    "price_drop_at": "19.12.2026 12:58"
+  },
+  {
+    "id": "211314303",
+    "title": "Škoda Scala 1.5 TSi,ČR,Style,DSG,LED",
+    "price": "297 000 Kč",
+    "details": "2019  ·  133 752 km  ·  Benzín  ·  Automatická  ·  Hlavní město Praha  ·  Auto ESA",
+    "link": "https://www.sauto.cz/osobni/detail/skoda/scala/211314303",
+    "image": "https://d19-a.sdn.cz/d_19/c_img_qI_A/kPWfy1wi0LC4qDmRBSInLWP2/51dc.jpeg?fl=exf|res,360,270,3|jpg,80,,1",
+    "eq": [
+      "carplay"
+    ],
+    "old_price": "319 300 Kč",
+    "found_at": "19.12.2026 12:58",
+    "price_drop_at": "19.12.2026 12:58"
+  },
+  {
+    "id": "211274349",
+    "title": "Mercedes-Benz Třídy A A180d NAVIGACE LED KAMERA",
+    "price": "269 990 Kč",
+    "details": "2018  ·  119 800 km  ·  Nafta  ·  Automatická  ·  Pardubice  ·  Auto Vašíček",
+    "link": "https://www.sauto.cz/osobni/detail/mercedes-benz/tridy-a/211274349",
+    "image": "https://d19-a.sdn.cz/d_19/c_img_qG_B/kcKfrMAkFCpZ9wJl9IEvUjP/26e9.jpeg?fl=exf|res,360,270,3|jpg,80,,1",
+    "eq": [
+      "heated"
+    ],
+    "old_price": "299 990 Kč",
+    "found_at": "19.12.2026 12:58",
+    "price_drop_at": "19.12.2026 12:58"
+  }
+]
